@@ -1,0 +1,82 @@
+/* Escena del reel */
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#techo { height: 700px; }
+.titular { text-shadow: none; filter: drop-shadow(0 6px 26px rgba(4,6,14,.75)); }
+
+/* App */
+#app { background: #0a0a0b; perspective: 2400px; visibility: hidden; }
+#app .luz { position: absolute; inset: 0; background: radial-gradient(52% 42% at 50% 52%, rgba(255,59,31,.30), rgba(255,59,31,.07) 55%, transparent 75%), radial-gradient(70% 40% at 50% 100%, rgba(90,120,190,.22), transparent 70%); }
+#app .cinta, #tramo svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.c1, .g1, .g2 { fill: none; stroke: #ff3b1f; stroke-linecap: round; stroke-dasharray: 1000 1000; }
+.c1 { stroke-width: 14; filter: drop-shadow(0 0 22px rgba(255,59,31,.9)); }
+.cel { position: absolute; left: 140px; top: 270px; width: 800px; height: 1590px; border-radius: 128px; padding: 22px; box-sizing: border-box;
+  background: linear-gradient(115deg, #d9d3c9 0, #6f6a62 9%, #2c2a27 30%, #55514a 62%, #bdb6aa 90%, #6d675f 100%);
+  box-shadow: inset 0 0 0 3px rgba(255,255,255,.45), inset 0 0 0 9px rgba(20,18,16,.55), 0 60px 140px rgba(0,0,0,.85), 0 0 90px rgba(255,190,150,.16); }
+.cel .b { position: absolute; width: 10px; border-radius: 6px; background: linear-gradient(90deg, #a9a297, #4c4842); left: -8px; }
+.cel .b1 { top: 260px; height: 70px; } .cel .b2 { top: 380px; height: 130px; } .cel .b3 { top: 535px; height: 130px; } .cel .b4 { left: auto; right: -8px; top: 430px; height: 200px; }
+.pantalla { position: relative; width: 756px; height: 1546px; border-radius: 108px; overflow: hidden; background: #0a0a0b; border: 12px solid #000; box-sizing: border-box; color: #f4f4f2; padding: 0 36px; }
+.estado { display: flex; justify-content: space-between; align-items: center; height: 92px; padding: 6px 34px 0; font-size: 30px; font-weight: 500; }
+.estado span { font-size: 23px; opacity: .85; }
+.isla { position: absolute; left: 256px; top: 24px; width: 220px; height: 60px; border-radius: 40px; background: #000; }
+.cab { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; }
+.cab h2 { margin: 0; font-size: 56px; font-weight: 500; letter-spacing: -.02em; } .cab p { margin: 4px 0 0; font-size: 29px; color: #b9b9b6; }
+.cab em { font-style: normal; font-size: 26px; font-weight: 500; border: 2px solid rgba(255,59,31,.55); border-radius: 40px; padding: 8px 20px; display: flex; gap: 12px; align-items: center; }
+.cab em i { width: 14px; height: 14px; border-radius: 50%; background: #ff3b1f; box-shadow: 0 0 14px #ff3b1f; }
+.mapa { position: relative; margin-top: 24px; height: 380px; border-radius: 40px; overflow: hidden; background: #17181a; }
+.mapa svg { width: 100%; height: 100%; }
+.mapa .calles path { stroke: #3d414a; stroke-width: 6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.mapa .aven { stroke: #5a606c; stroke-width: 11; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.mapa .verde { fill: #1f3326; }
+.mapa u { position: absolute; right: 16px; bottom: 10px; text-decoration: none; font-size: 17px; color: #c4c4c1; background: rgba(10,10,11,.8); border-radius: 12px; padding: 3px 10px; }
+.mapa .rec { fill: none; stroke: #ff3b1f; stroke-width: 11; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1000 1000; filter: drop-shadow(0 0 9px #ff3b1f); }
+.mapa .ini { fill: #f4f4f2; } .mapa .yo { fill: #ff3b1f; stroke: #f4f4f2; stroke-width: 7; }
+.mapa span { position: absolute; left: 24px; top: 20px; font-size: 25px; background: rgba(10,10,11,.85); border-radius: 30px; padding: 8px 20px; }
+.km { display: flex; align-items: baseline; justify-content: center; gap: 16px; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.km b { font-size: 232px; font-weight: 500; letter-spacing: -.05em; line-height: 1.04; } .km span { font-size: 56px; color: #b9b9b6; }
+.tres { display: flex; border-top: 2px solid #2a2b2f; border-bottom: 2px solid #2a2b2f; padding: 16px 0; }
+.tres div { flex: 1; text-align: center; } .tres b { display: block; font-size: 54px; font-weight: 500; font-variant-numeric: tabular-nums; } .tres span { font-size: 24px; color: #a6a6a3; }
+.parc { margin-top: 16px; }
+.parc div { display: grid; grid-template-columns: 190px 1fr 100px; align-items: center; gap: 18px; font-size: 29px; height: 50px; }
+.parc i { height: 14px; border-radius: 10px; background: linear-gradient(90deg, #5a2018, #ff3b1f); } .parc b { font-weight: 500; text-align: right; }
+.ruta { display: flex; gap: 24px; align-items: center; margin-top: 18px; padding: 20px 24px; border-radius: 40px; background: linear-gradient(120deg, #2a211a, #17181a 70%); border: 2px solid #4a3a26; }
+.ruta img { width: 152px; height: 152px; } .ruta small { display: block; font-size: 23px; color: #c9b48f; } .ruta b { display: block; font-size: 44px; font-weight: 500; letter-spacing: -.02em; } .ruta p { margin: 2px 0 0; font-size: 26px; color: #c9c9c6; }
+.boton { margin: 22px auto 0; width: 440px; height: 96px; border-radius: 60px; background: #ff3b1f; display: flex; align-items: center; justify-content: center; font-size: 36px; font-weight: 500; }
+
+/* Medalla */
+#fondoFin { background: radial-gradient(70% 42% at 50% 40%, #2a1d10 0, #0a0a0b 75%); visibility: hidden; }
+#med { visibility: hidden; perspective: 2200px; }
+#med .rayos { position: absolute; left: -510px; top: -90px; width: 2100px; height: 2100px; border-radius: 50%; opacity: 0;
+  background: repeating-conic-gradient(from 0deg, rgba(255,196,110,.20) 0 3.2deg, transparent 3.2deg 9deg, rgba(255,196,110,.09) 9deg 10.5deg, transparent 10.5deg 15deg);
+  -webkit-mask-image: radial-gradient(closest-side, #000 25%, transparent 82%); }
+#med .aura { position: absolute; left: -60px; top: 360px; width: 1200px; height: 1200px; background: radial-gradient(closest-side, rgba(255,190,90,.55), rgba(255,130,50,.2) 55%, transparent); mix-blend-mode: screen; opacity: 0; }
+#med .caja { position: absolute; left: 90px; top: 510px; width: 900px; height: 900px; transform-style: preserve-3d; }
+#med .giro { position: absolute; inset: 0; transform-style: preserve-3d; }
+#med .moneda { position: absolute; left: 0; top: 0; width: 900px; height: 900px; overflow: visible; opacity: 0; shape-rendering: geometricPrecision; }
+#med .sol { position: absolute; inset: 0; border-radius: 50%; transform: translateZ(2px);
+  background: radial-gradient(circle at 46% 44%, #ffecc4 0, #ffd68a 38%, #ffb04a 72%, #ff7a2c 100%); box-shadow: 0 0 90px 40px rgba(255,160,70,.6); }
+#med .polvo { position: absolute; inset: 0; opacity: 0; }
+#med .polvo i { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, #ffe3ad, rgba(255,180,80,0)); }
+
+/* Línea de la ruta */
+#tramo { visibility: hidden; }
+.g1 { stroke-width: 9; } .g2 { stroke-width: 34; opacity: .22; filter: blur(10px); }
+#tramo circle { fill: #f4f4f2; } #tramo circle.aro { fill: #0a0a0b; stroke: #ff3b1f; stroke-width: 6; }
+#tramo span { position: absolute; font-size: 62px; font-weight: 500; letter-spacing: -.02em; line-height: 1; white-space: nowrap; opacity: 0; }
+#tramo small { display: block; margin-top: 10px; font-family: "Micro", monospace; font-size: 28px; letter-spacing: .14em; color: #c4c4c1; font-weight: 400; }
+#tramo .e0 { left: 80px; top: 1650px; } #tramo .e1 { right: 80px; top: 1170px; text-align: right; }
+
+/* Cierre */
+#fin { visibility: hidden; }
+#fin .alba { position: absolute; left: 0; top: 1150px; width: 1080px; height: 770px; background: radial-gradient(90% 75% at 50% 100%, rgba(255,120,60,.42), rgba(90,100,160,.24) 45%, transparent 78%); }
+.punto { position: absolute; left: 518px; top: 432px; width: 44px; height: 44px; border-radius: 50%; background: #ff3b1f; box-shadow: 0 0 30px 10px rgba(255,59,31,.55); opacity: 0; }
+.punto i { position: absolute; left: -19px; top: -19px; width: 76px; height: 76px; border: 4px solid #ff3b1f; border-radius: 50%; opacity: 0; }
+.logo { position: absolute; left: 0; top: 770px; width: 1080px; display: flex; justify-content: center; font-size: 190px; font-weight: 300; line-height: 1; }
+.logo span { display: block; opacity: 0; margin: 0 14px; }
+#fin .frase { position: absolute; left: 0; top: 1560px; width: 1080px; margin: 0; text-align: center; font-size: 86px; font-weight: 300; letter-spacing: -.035em; opacity: 0; transform-origin: 50% 100%; }
+#fin .frase b { font-weight: 500; }
+
+/* Degradado detrás de los titulares de la Muralla: contraste del rojo */
+#velo { position: absolute; left: 0; top: 0; width: 1080px; height: 860px; visibility: hidden; background: linear-gradient(180deg, rgba(9,8,14,.79) 0, rgba(9,8,14,.79) 520px, rgba(9,8,14,.26) 600px, rgba(9,8,14,0) 670px); }
+#fin .frase { text-shadow: 0 4px 24px rgba(3,4,10,.95); }
+/* Entre 11 y 14 s el texto va apenas más cálido: al fundirse con el cielo azul no pasa por tonos cian. */
+.titular.calido span, .titular.calido em { -webkit-text-fill-color: #f8f0e4; color: #f8f0e4; }

@@ -1,0 +1,8 @@
+{
+  "aprobado": true,
+  "notas": [
+    "Lo más flojo (no bloquea): segundos 17,5–18,5 (c070–c074, se ve en 18,0 s): la cámara cenital sobre la Muralla deja el piso del pasillo con el mismo ladrillo y el mismo tono que la cara del muro, y la línea roja (x≈460–890, y≈1130–1190) parece pegada sobre la pared en vez de ir por el piso. Qué hacer en lienzo.js: darle al piso del pasillo un material propio (losa gris más clara y con más rugosidad que el ladrillo del muro) y bajar la cámara unos 10–15° para que se lean el piso y los dos parapetos. Para verificar: en 18,0 s se distinguen tres franjas (parapeto, piso, parapeto) y la línea queda dentro de la del medio.",
+    "Lo más flojo (no bloquea): segundos 14–25: los árboles son blobs de esferas con el mismo tamaño y tono repetidos en todo el bosque. Si sobra tiempo, variar escala (0,7–1,4), tono (3–4 verdes y algún ocre) y sumar algunos conos/copas altas para que el bosque no se vea de juguete al lado de la Muralla, que sí tiene material."
+  ],
+  "siguen": []
+}

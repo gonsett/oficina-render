@@ -1,0 +1,5 @@
+{"ronda": 2, "notas": [
+ {"nota": 1, "hecho": "compositions/lienzo.js: los planos de montaña con alfa se reemplazaron por 4 anillos de 360°, opacos (MeshBasicMaterial sin transparencia, con depthWrite), bajados hasta y=-260 para que no se vea su borde; la distancia la da la niebla de la escena. Se quitaron las brumas translúcidas y se hundió el borde del terreno. Revisado cada 0,25 s entre 20 y 25 s: siluetas continuas, sin huecos, superposiciones ni rectángulos."},
+ {"nota": 2, "hecho": "compositions/lienzo.js: sobre la Muralla el tubo se reemplazó por una cinta plana de ancho constante sobre el eje del pasillo; las torres tienen ahora un paso en arco y la línea entra por la puerta. La punta y el final de la línea se cortan juntos en el último tramo visible cuando una torre o un parapeto lo tapa; se ajustó la cámara entre 13,4 y 16 s. Revisado cada 0,25 s entre 14 y 25 s."},
+ {"nota": 3, "hecho": "compositions/lienzo.js: edificios del farol (33,25–36 s) con alturas variadas, cornisas, molduras, balcones con baranda y remates de azotea (tanques y antenas)."}
+]}
