@@ -1,0 +1,78 @@
+/* Escena del reel 7/12 «Enero empieza hoy»: el lacre es la aguja. */
+.abs { position: absolute; left: 0; top: 0; }
+.oculto { visibility: hidden; opacity: 0; }
+.sello { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.sello .cuerpo { position: absolute; left: -622px; top: -590px; width: 1237px; height: 1272px; filter: drop-shadow(0 46px 44px rgba(0,0,0,.6)); }
+.sello img { position: absolute; left: 0; top: 0; width: 1237px; height: 1272px; max-width: none; }
+.brillo { position: absolute; left: 0; top: 0; width: 1237px; height: 1272px; overflow: hidden; mix-blend-mode: soft-light; opacity: .5;
+  -webkit-mask-size: 1237px 1272px; mask-size: 1237px 1272px; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.brillo i, .barrido i { position: absolute; left: 0; top: -10%; width: 34%; height: 120%; background: linear-gradient(90deg, transparent, #fbf6ec 50%, transparent); transform: translateX(-160%); }
+.sobre { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.sobre img { position: absolute; max-width: none; }
+.barrido { -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.sombra { filter: drop-shadow(0 40px 46px rgba(0,0,0,.62)); }
+
+.gigante { position: absolute; left: 70px; font-weight: 400; letter-spacing: -.045em; line-height: 1; white-space: nowrap; color: #fbf6ec; z-index: 9; }
+.gigante em { font-style: normal; color: #d6a548; }
+.regla-t { position: absolute; left: 76px; right: 76px; z-index: 9; display: flex; align-items: center; gap: 18px; font-family: "Micro", monospace; font-size: 30px; letter-spacing: .22em; color: #e2c47e; white-space: nowrap; }
+.regla-t::before { content: ''; width: 12px; height: 12px; border-radius: 6px; background: #d6a548; }
+.regla-t::after { content: ''; flex: 1; height: 2px; background: #a87a22; }
+.centrado { position: absolute; left: 0; width: 1080px; text-align: center; white-space: nowrap; z-index: 9; }
+.ejemplo { font-family: "Micro", monospace; font-size: 26px; letter-spacing: .24em; color: #e2c47e; }
+
+/* Titular de «todo junto» */
+.junto { letter-spacing: -.045em; color: #fbf6ec; }
+.junto span { display: block; font-size: 82px; font-weight: 300; line-height: 1.05; }
+.junto b { display: block; font-size: 168px; font-weight: 500; line-height: 1.02; }
+.junto em { font-style: normal; color: #d6a548; }
+
+/* Cifras por columnas */
+.cifra { display: flex; justify-content: center; align-items: flex-start; font-variant-numeric: tabular-nums; line-height: 1.1; height: 1.1em; white-space: nowrap; font-weight: 300; letter-spacing: -.02em; }
+.cifra .s { display: block; height: 1.1em; }
+.cifra .col { display: block; width: .63em; height: 1.1em; overflow: hidden; text-align: center; }
+.cifra .col b { display: block; font-weight: inherit; }
+.cifra .col span { display: block; height: 1.1em; }
+.cifra .signo { margin-right: .2em; }
+.miel { color: #d6a548; }
+
+/* Lista de gastos de diciembre */
+.gasto { position: absolute; left: 76px; width: 928px; height: 170px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid rgba(226,196,126,.34); z-index: 9; }
+.gasto .nom { font-size: 50px; font-weight: 600; letter-spacing: .07em; color: #fbf6ec; }
+.gasto .cifra { color: #d6a548; }
+
+.mes { position: absolute; left: 76px; width: 928px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; z-index: 9; }
+.mes .h { font-family: "Micro", monospace; font-size: 24px; letter-spacing: .12em; text-align: center; color: #e2c47e; height: 34px; }
+.mes .d { height: 82px; border-radius: 14px; background: #211a12; display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight: 600; color: #fbf6ec; position: relative; }
+.mes .d u { position: absolute; inset: 0; border-radius: 14px; background: #d6a548; opacity: 0; }
+.mes .d span { position: relative; }
+
+/* Tarjetas de producto */
+.tarjeta { position: absolute; left: 76px; width: 928px; box-sizing: border-box; padding: 40px 50px; border-radius: 40px; background: #fbf6ec; color: #211a12; box-shadow: 0 40px 60px rgba(0,0,0,.55); }
+.rot { font-size: 25px; font-weight: 600; letter-spacing: .18em; color: rgba(33,26,18,.68); white-space: nowrap; }
+.cab { display: flex; justify-content: space-between; align-items: flex-end; margin: 8px 0 22px; white-space: nowrap; }
+.cab .tit { font-size: 100px; font-weight: 600; letter-spacing: -.035em; line-height: 1; }
+.cab .tot { text-align: right; }
+.cab .tot b { display: block; font-size: 62px; font-weight: 300; line-height: 1.15; }
+.fila { position: relative; display: flex; justify-content: space-between; align-items: center; height: 124px; border-top: 2px solid rgba(33,26,18,.13); white-space: nowrap; }
+.fila .marca { position: absolute; left: -24px; right: -24px; top: 6px; bottom: 6px; border-radius: 18px; background: #e2c47e; opacity: 0; }
+.fila .txt, .fila .val { position: relative; }
+.fila .nom { display: block; font-size: 46px; font-weight: 600; line-height: 1.15; }
+.fila .det { display: block; font-size: 28px; color: rgba(33,26,18,.72); line-height: 1.3; }
+.fila .val { font-size: 66px; font-weight: 300; }
+.pie { display: flex; justify-content: space-between; align-items: center; border-top: 3px solid #a87a22; padding-top: 24px; white-space: nowrap; }
+.pie b { font-size: 56px; font-weight: 600; }
+
+.cat { border-top: 2px solid rgba(33,26,18,.13); padding: 16px 0 14px; white-space: nowrap; }
+.cat .l1 { display: flex; justify-content: space-between; align-items: baseline; }
+.cat .nom { font-size: 46px; font-weight: 600; }
+.cat .val { font-size: 56px; font-weight: 300; }
+.cat .val small { font-size: 29px; font-weight: 400; color: rgba(33,26,18,.72); }
+.barra { height: 22px; border-radius: 11px; background: rgba(33,26,18,.1); margin: 8px 0 10px; overflow: hidden; }
+.barra i { display: block; height: 100%; border-radius: 11px; background: #a87a22; transform-origin: 0 50%; }
+.mov { display: flex; justify-content: space-between; font-size: 30px; line-height: 1.5; color: rgba(33,26,18,.82); }
+.mov b { font-weight: 600; color: #211a12; }
+.sel { display: inline-block; padding: 14px 28px; border-radius: 40px; background: #a87a22; color: #fbf6ec; font-size: 27px; font-weight: 600; letter-spacing: .14em; white-space: nowrap; }
+.polvo { position: absolute; left: 0; top: 0; border-radius: 50%; background: #e2c47e; opacity: 0; }
+
+/* Sin viñeta: ensuciaba de gris las esquinas de las tarjetas. */
+#vin { display: none; }

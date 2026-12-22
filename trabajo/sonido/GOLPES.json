@@ -1,0 +1,669 @@
+{
+ "duracion": 33,
+ "voz": [
+  {
+   "en": 0.15,
+   "desde": 0.06,
+   "dur": 1.66
+  },
+  {
+   "en": 2.2,
+   "desde": 1.72,
+   "dur": 1.16
+  },
+  {
+   "en": 4.1,
+   "desde": 3.06,
+   "dur": 0.94
+  },
+  {
+   "en": 5.4,
+   "desde": 4.26,
+   "dur": 0.9
+  },
+  {
+   "en": 6.6,
+   "desde": 5.28,
+   "dur": 0.94
+  },
+  {
+   "en": 7.75,
+   "desde": 6.42,
+   "dur": 2.04
+  },
+  {
+   "en": 10.15,
+   "desde": 8.58,
+   "dur": 0.98
+  },
+  {
+   "en": 11.5,
+   "desde": 9.66,
+   "dur": 1.52
+  },
+  {
+   "en": 13.9,
+   "desde": 11.3,
+   "dur": 1.34
+  },
+  {
+   "en": 17.0,
+   "desde": 12.64,
+   "dur": 2.2
+  },
+  {
+   "en": 22.2,
+   "desde": 14.98,
+   "dur": 2.42
+  },
+  {
+   "en": 26.9,
+   "desde": 17.62,
+   "dur": 0.68
+  },
+  {
+   "en": 30.1,
+   "desde": 18.42,
+   "dur": 0.96
+  }
+ ],
+ "musica": [
+  {
+   "archivo": "musica/mk480-curiosity.mp3",
+   "en": 3.9,
+   "desde": 8,
+   "dur": 5.4,
+   "db": -19,
+   "entra": 0.5,
+   "sale": 0.4
+  },
+  {
+   "archivo": "musica/uplifting-dramatic_subida-lenta-emotiva_fs608811.mp3",
+   "en": 10.4,
+   "desde": 24,
+   "dur": 22.6,
+   "db": -15,
+   "entra": 0.8,
+   "sale": 1.6
+  }
+ ],
+ "efectos": [
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 0.3,
+   "desde": 0,
+   "dur": 0.6,
+   "db": -4
+  },
+  {
+   "archivo": "sfx/mk2385-papel-arruga.mp3",
+   "en": 0.34,
+   "desde": 0.8,
+   "dur": 0.3,
+   "db": -10,
+   "filtro": "highpass=f=2000"
+  },
+  {
+   "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3",
+   "en": 0.34,
+   "desde": 0,
+   "dur": 1.6,
+   "db": -13,
+   "filtro": "lowpass=f=900"
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 0.8,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 1.1,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 1.36,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 1.6,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 1.8,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 1.98,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.14,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.28,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.4,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.51,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.6,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.69,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.78,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.87,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 2.96,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.05,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.14,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.23,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.32,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.41,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.5,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.59,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 3.68,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 3.6,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 4.07,
+   "desde": 0,
+   "dur": 0.6,
+   "db": -8,
+   "filtro": "highpass=f=400"
+  },
+  {
+   "archivo": "sfx/mk1993-monedas-tintinean.mp3",
+   "en": 4.14,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 5.37,
+   "desde": 0,
+   "dur": 0.6,
+   "db": -8,
+   "filtro": "highpass=f=400"
+  },
+  {
+   "archivo": "sfx/mk2003-monedas.mp3",
+   "en": 5.44,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 6.57,
+   "desde": 0,
+   "dur": 0.6,
+   "db": -8,
+   "filtro": "highpass=f=400"
+  },
+  {
+   "archivo": "sfx/mk1989-bolsa-dinero-cae.mp3",
+   "en": 6.64,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 7.95,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.07,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.19,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.31,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.43,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.55,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.67,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.79,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 8.91,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 9.03,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 9.15,
+   "desde": 0,
+   "dur": 0.1,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1492.mp3",
+   "en": 9.55,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -14
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 10.36,
+   "desde": 0,
+   "dur": 0.6,
+   "db": -3
+  },
+  {
+   "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3",
+   "en": 10.38,
+   "desde": 0,
+   "dur": 1.8,
+   "db": -12,
+   "filtro": "lowpass=f=700"
+  },
+  {
+   "archivo": "sfx/mk1530-papel-desliza.mp3",
+   "en": 11.28,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -10
+  },
+  {
+   "archivo": "sfx/mk1104-pagina-pasa.mp3",
+   "en": 11.75,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -9
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 12.3,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 12.5,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 12.7,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 12.9,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 13.1,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -22
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 13.85,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 14.19,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 14.53,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 14.87,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 15.21,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 16.55,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -9
+  },
+  {
+   "archivo": "sfx/mk1490.mp3",
+   "en": 16.6,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1530-papel-desliza.mp3",
+   "en": 16.72,
+   "desde": 0,
+   "dur": 1.0,
+   "db": -10
+  },
+  {
+   "archivo": "sfx/mk2358.mp3",
+   "en": 17.5,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk2358.mp3",
+   "en": 18.05,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk2358.mp3",
+   "en": 18.6,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk2356.mp3",
+   "en": 19.3,
+   "desde": 0,
+   "dur": 0.3,
+   "db": -12
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 20.3,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk1471-whoosh-viento.mp3",
+   "en": 21.55,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -12
+  },
+  {
+   "archivo": "sfx/mk1104-pagina-pasa.mp3",
+   "en": 22.35,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -9,
+   "filtro": "lowpass=f=4500"
+  },
+  {
+   "archivo": "sfx/mk1939-monedas-mano.mp3",
+   "en": 22.4,
+   "desde": 0,
+   "dur": 1.1,
+   "db": -17
+  },
+  {
+   "archivo": "sfx/mk2908-impacto-trailer.mp3",
+   "en": 23.62,
+   "desde": 0,
+   "dur": 2.6,
+   "db": -17,
+   "filtro": "lowpass=f=2500"
+  },
+  {
+   "archivo": "sfx/mk2003-monedas.mp3",
+   "en": 23.66,
+   "desde": 0,
+   "dur": 1.1,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 26.25,
+   "desde": 0,
+   "dur": 1.2,
+   "db": -13
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 26.6,
+   "desde": 0,
+   "dur": 0.5,
+   "db": -12
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 27.5,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 28.1,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 28.7,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk1060-tic.mp3",
+   "en": 29.2,
+   "desde": 0,
+   "dur": 0.2,
+   "db": -20
+  },
+  {
+   "archivo": "sfx/mk2857-traba-toque.mp3",
+   "en": 29.46,
+   "desde": 0,
+   "dur": 0.8,
+   "db": -2
+  },
+  {
+   "archivo": "sfx/mk1492.mp3",
+   "en": 30.1,
+   "desde": 0,
+   "dur": 1.2,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3",
+   "en": 30.45,
+   "desde": 0,
+   "dur": 2.5,
+   "db": -16,
+   "filtro": "lowpass=f=900"
+  }
+ ],
+ "silencios": []
+}

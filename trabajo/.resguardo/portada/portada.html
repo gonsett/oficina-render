@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../compositions/marca.css">
+<style>
+html, body { margin: 0; background: #0b0906; }
+#p { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0b0906; color: #fbf6ec; font-family: "Titulos", sans-serif; }
+.regla { position: absolute; left: 76px; right: 76px; top: 290px; display: flex; align-items: center; gap: 18px; font-family: "Micro", monospace; font-size: 30px; letter-spacing: .22em; color: #e2c47e; white-space: nowrap; }
+.regla::before { content: ''; width: 12px; height: 12px; border-radius: 6px; background: #d6a548; }
+.regla::after { content: ''; flex: 1; height: 2px; background: #a87a22; }
+h1 { position: absolute; left: 66px; top: 370px; margin: 0; font-weight: 400; font-size: 214px; line-height: .98; letter-spacing: -.048em; white-space: nowrap; }
+h1 em { font-style: normal; color: #d6a548; }
+.pie { position: absolute; left: 76px; top: 1046px; font-size: 54px; font-weight: 300; white-space: nowrap; }
+.pie b { font-weight: 600; }
+.sello { position: absolute; left: -52px; top: 1110px; width: 1237px; height: 1272px; transform: scale(1.2) rotate(14deg); transform-origin: 622px 590px; filter: drop-shadow(0 46px 44px rgba(0,0,0,.6)); }
+.sello img { position: absolute; left: 0; top: 0; width: 1237px; height: 1272px; }
+</style>
+</head>
+<body>
+<div id="p">
+  <div class="sello">
+    <img src="../compositions/img/mitad-izq.webp" style="transform: translate(-12px, 6px) rotate(-2deg)" alt="">
+    <img src="../compositions/img/mitad-der.webp" style="transform: translate(14px, -12px) rotate(2deg)" alt="">
+  </div>
+  <div class="regla">CAUDAL · RUMBO</div>
+  <h1>Enero<br>empieza<br><em>hoy.</em></h1>
+  <div class="pie">Armalo <b>antes de que llegue.</b></div>
+</div>
+<script>
+window.portadaLista = Promise.all([document.fonts.ready].concat([].map.call(document.images, function (i) { return i.decode(); })));
+</script>
+</body>
+</html>

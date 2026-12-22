@@ -1,0 +1,9 @@
+{
+  "imagenes": [
+    {"archivo": "sobre-cerrado.png", "origen": "biblioteca", "descripcion": "Sobre de algodón marfil cerrado con lacre miel, frontal. En lugar de la brújula: gancho y enero armado antes de que empiece."},
+    {"archivo": "lacre-partido.png", "origen": "biblioteca", "descripcion": "Lacre miel quebrado en dos, con esquirlas. Para los golpes de gasto: regalos, fiestas, vacaciones."},
+    {"archivo": "sobre-abierto.png", "origen": "biblioteca", "descripcion": "Sobre abierto y vacío, solapa levantada. De él salen las tarjetas de Presupuesto y Gastos."},
+    {"archivo": "sobre-plegado.png", "origen": "biblioteca", "descripcion": "Sobre plegado con medio lacre. Opcional: el diciembre que se llevó la plata."}
+  ],
+  "nota": "GUION.md pide una brújula, que no está en la biblioteca, y hoy no hay cupo. El sobre es una adaptación: GUION.md y la locución no se modificaron y hay que ajustarlos antes de componer (aguja, norte, rumbo, tapa y sus sonidos). El sobre ya aparece en otros reels de diciembre; balanza y pluma quedan afuera porque GUION.md las descarta."
+}
