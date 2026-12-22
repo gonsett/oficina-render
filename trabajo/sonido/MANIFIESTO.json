@@ -1,0 +1,100 @@
+{
+  "archivos": [
+    {
+      "archivo": "sonido/mezcla.wav",
+      "tipo": "mezcla",
+      "fuente": "src/mezclar.mjs desde sonido/GOLPES.json",
+      "licencia": "la de cada componente"
+    },
+    {
+      "archivo": "sonido/voz/voz.wav",
+      "tipo": "voz",
+      "fuente": "voz de la marca (estación voz)",
+      "licencia": "propia"
+    },
+    {
+      "archivo": "sonido/musica/epic-orchestra_trailer-pareja_fs218744.mp3",
+      "tipo": "musica",
+      "fuente": "https://freesound.org/s/218744/",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/amb-cigarras.wav",
+      "tipo": "sfx",
+      "fuente": "Wikimedia Commons «Cicada 20200619.wav» (Shyamal)",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2427-brisa-arboles.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2427",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk375-calle-gente.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 375",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1274-pasos-rapidos-ruta.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1274",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1461-whoosh-viento-corto.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1461",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1076-bip-listo.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1076",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1471-whoosh-viento.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1471",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2918.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2918",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2658-viento-ambiente.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2658",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1143-impacto-grave-whoosh.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1143",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2908-impacto-trailer.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2908",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk535-pasos-crujientes.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 535",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk490-latido-unico.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 490",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    }
+  ]
+}

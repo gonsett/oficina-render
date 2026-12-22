@@ -1,0 +1,14 @@
+{
+  "imagenes": [
+    {
+      "archivo": "celular-titanio.png",
+      "origen": "biblioteca",
+      "descripcion": "Teléfono de titanio cepillado sin marcas, pantalla negra, vista frontal recta. Para la toma de 7,5 a 11,5 s; la pantalla real de la app se compone encima."
+    },
+    {
+      "archivo": "medalla-inca.png",
+      "origen": "chatgpt",
+      "descripcion": "Medalla redonda de bronce dorado envejecido del Camino Inca, con Machu Picchu en alto relieve: terrazas y muros de piedra, el pico Huayna Picchu detrás y el borde formado por anillos concéntricos finos; sin texto, sin logos y sin cinta. Vista frontal recta, disco completo y bien circular, luz latera"
+    }
+  ]
+}

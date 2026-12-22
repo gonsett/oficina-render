@@ -1,0 +1,36 @@
+{
+ "duracion": 37,
+ "voz": [
+  { "en": 0.25, "desde": 0.0, "dur": 5.42 },
+  { "en": 5.85, "desde": 5.48, "dur": 1.66 },
+  { "en": 8.4, "desde": 7.22, "dur": 1.72 },
+  { "en": 10.75, "desde": 8.96, "dur": 2.46 },
+  { "en": 20.6, "desde": 11.52, "dur": 2.74 },
+  { "en": 25.7, "desde": 14.3, "dur": 1.42 },
+  { "en": 33.1, "desde": 15.74, "dur": 1.25 }
+ ],
+ "musica": [
+  { "archivo": "musica/epic-orchestra_trailer-pareja_fs218744.mp3", "en": 11.5, "desde": 27.5, "dur": 25.5, "db": -8, "entra": 1.6, "sale": 3.0 }
+ ],
+ "efectos": [
+  { "archivo": "sfx/amb-cigarras.wav", "en": 0.0, "desde": 3.0, "dur": 11.5, "db": -20 },
+  { "archivo": "sfx/mk2427-brisa-arboles.mp3", "en": 0.0, "desde": 0.0, "dur": 11.5, "db": -19 },
+  { "archivo": "sfx/mk375-calle-gente.mp3", "en": 0.0, "desde": 8.0, "dur": 7.5, "db": -27, "filtro": "lowpass=f=1400" },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 0.0, "desde": 1.0, "dur": 7.5, "db": -11 },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 7.5, "desde": 8.5, "dur": 4.0, "db": -23, "filtro": "lowpass=f=800" },
+  { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 7.35, "desde": 0.0, "dur": 1.4, "db": -10 },
+  { "archivo": "sfx/mk1076-bip-listo.mp3", "en": 7.75, "desde": 0.0, "dur": 1.3, "db": -18 },
+  { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 11.3, "desde": 0.0, "dur": 1.5, "db": -9 },
+  { "archivo": "sfx/mk2918.mp3", "en": 10.1, "desde": 0.0, "dur": 7.0, "db": -8 },
+  { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 12.0, "desde": 4.0, "dur": 16.0, "db": -17 },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 14.4, "desde": 11.0, "dur": 10.6, "db": -21, "filtro": "highpass=f=150" },
+  { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 24.82, "desde": 0.0, "dur": 1.4, "db": -12 },
+  { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 27.75, "desde": 0.0, "dur": 1.5, "db": -12 },
+  { "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3", "en": 28.45, "desde": 0.0, "dur": 4.0, "db": -7 },
+  { "archivo": "sfx/mk2908-impacto-trailer.mp3", "en": 28.05, "desde": 0.0, "dur": 4.9, "db": -5 },
+  { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 32.2, "desde": 0.0, "dur": 1.5, "db": -11 },
+  { "archivo": "sfx/amb-cigarras.wav", "en": 32.6, "desde": 20.0, "dur": 4.4, "db": -28 },
+  { "archivo": "sfx/mk535-pasos-crujientes.mp3", "en": 34.45, "desde": 1.0, "dur": 0.6, "db": -12 },
+  { "archivo": "sfx/mk490-latido-unico.mp3", "en": 34.75, "desde": 0.0, "dur": 1.1, "db": -9 }
+ ]
+}

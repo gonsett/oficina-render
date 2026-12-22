@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:GS;font-weight:300;src:url(../compositions/fonts/gs-300.woff2)}
+@font-face{font-family:GS;font-weight:500;src:url(../compositions/fonts/gs-500.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0a0b;color:#f4f4f2;font-family:GS,sans-serif;text-align:center}
+div,h1,p,img,svg{position:absolute}
+.luz{left:0;top:260px;width:1080px;height:1040px;background:radial-gradient(closest-side,rgba(255,59,31,.22),transparent)}
+.marca{top:280px;left:0;width:100%;font-weight:500;font-size:46px;letter-spacing:.42em;padding-left:.42em}
+.marca i{display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff3b1f;margin-left:-6px}
+.medalla{top:382px;left:150px;width:780px;height:780px;border-radius:50%;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 90px rgba(255,190,110,.2)}
+h1{top:1196px;left:0;width:100%;font-weight:500;font-size:132px;line-height:1.02;letter-spacing:-.04em}
+h1 em{font-style:normal;color:#ff3b1f}
+p{top:1510px;left:0;width:100%;font-weight:300;font-size:48px;line-height:1.3;color:#ecece8}
+</style>
+</head>
+<body>
+<div class="luz"></div>
+<div class="marca">TAIVAL<i></i></div>
+<img class="medalla" src="../compositions/img/medalla.webp" alt="">
+<h1>Ninguna vuelta<br><em>es en vano.</em></h1>
+<p>Tus vueltas a la plaza,<br>hasta Machu Picchu.</p>
+<script>
+window.portadaLista = Promise.all([document.fonts.ready, document.querySelector('img').decode()]);
+</script>
+</body>
+</html>

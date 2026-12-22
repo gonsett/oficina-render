@@ -1,0 +1,94 @@
+/* Escena del reel */
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.esc { visibility: hidden; }
+#techo { height: 620px; z-index: 10; }
+#velo { z-index: 10; position: absolute; left: 0; bottom: 0; width: 1080px; height: 820px; background: linear-gradient(0deg, rgba(10,10,11,.94) 0, rgba(10,10,11,.82) 34%, rgba(10,10,11,.46) 66%, transparent 100%); }
+.titular { text-shadow: none; filter: drop-shadow(0 4px 18px rgba(0,0,0,.55)); }
+.micro { text-shadow: 0 1px 6px rgba(0,0,0,.8); font-size: 25px; }
+
+#cont, #cont2 { z-index: 11; }
+.num { position: absolute; left: 66px; top: 262px; display: flex; align-items: baseline; gap: 14px; opacity: 0; filter: drop-shadow(0 4px 20px rgba(0,0,0,.6)); }
+.num b { font-weight: 500; font-size: 230px; letter-spacing: -.055em; line-height: 1; font-variant-numeric: tabular-nums; }
+.num i { font-style: normal; font-weight: 500; text-shadow: 0 2px 14px rgba(0,0,0,.9); font-size: 96px; color: #f4f4f2; }
+.sub { position: absolute; left: 70px; top: 496px; font-family: "Titulos", sans-serif; font-weight: 500; font-size: 52px; letter-spacing: -.01em; opacity: 0; text-shadow: 0 2px 10px rgba(0,0,0,.85); }
+/* sombra calma detrás del contador: ni casas ni tejas detrás del texto */
+#cont::before, #cont2::before { content: ""; position: absolute; left: 0; top: 0; width: 1080px; height: 860px; background: linear-gradient(180deg, rgba(10,10,11,.97) 0, rgba(10,10,11,.93) 540px, rgba(10,10,11,.6) 690px, transparent 100%); }
+#cont2::before { opacity: .8; }
+
+/* Celular y app */
+#tel { perspective: 2400px; }
+#tel .fondo-tel { position: absolute; inset: 0; background: radial-gradient(60% 38% at 50% 55%, rgba(255,59,31,.30), transparent 75%), radial-gradient(90% 60% at 50% 40%, #232427, #0a0a0b 80%); }
+#tel .hilo { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+.cel { position: absolute; left: 140px; top: 264px; width: 801px; height: 1577px; transform-style: preserve-3d; }
+.cel > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+#tel .sombra { position: absolute; left: 170px; top: 330px; width: 740px; height: 1500px; border-radius: 130px; box-shadow: 0 60px 110px 20px rgba(0,0,0,.7); }
+.pantalla .reflejo { position: absolute; inset: 0; overflow: hidden; border-radius: 108px; mix-blend-mode: screen; }
+.pantalla .reflejo i { position: absolute; left: 0; top: -200px; width: 420px; height: 2000px; transform-origin: 50% 50%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.04) 30%, rgba(255,255,255,.14) 52%, rgba(255,255,255,.03) 60%, transparent); rotate: 18deg; }
+.pantalla { position: absolute; left: 46px; top: 40px; width: 724px; height: 1520px; border-radius: 108px; overflow: hidden; background: #0a0a0b; color: #f4f4f2; }
+.pantalla .isla { position: absolute; left: 271px; top: 26px; width: 188px; height: 52px; border-radius: 30px; background: #000; border: 1px solid #222; }
+.estado { position: absolute; left: 66px; right: 52px; top: 36px; display: flex; justify-content: space-between; font-weight: 500; font-size: 29px; }
+.estado span:last-child { font-size: 23px; padding-top: 4px; }
+.pantalla .cab { position: absolute; left: 36px; right: 36px; top: 116px; display: flex; justify-content: space-between; align-items: center; }
+.cab b { display: block; font-weight: 500; font-size: 50px; letter-spacing: -.025em; }
+.cab span { display: block; font-weight: 300; font-size: 29px; color: #ecece8; margin-top: 2px; }
+.cab em { font-style: normal; font-weight: 500; font-size: 26px; display: flex; align-items: center; gap: 10px; border: 2px solid rgba(255,59,31,.6); border-radius: 40px; padding: 9px 18px; }
+.cab em i { width: 14px; height: 14px; border-radius: 50%; background: #ff3b1f; box-shadow: 0 0 12px 3px rgba(255,59,31,.8); }
+.pantalla .mapa { position: absolute; left: 32px; top: 250px; width: 660px; height: 390px; border-radius: 40px; overflow: hidden; }
+.mapa svg { width: 660px; height: 390px; }
+.mapa span { position: absolute; left: 20px; top: 16px; font-weight: 500; font-size: 27px; background: rgba(10,10,11,.86); padding: 7px 16px; border-radius: 14px; }
+.pantalla .km { position: absolute; left: 0; width: 724px; top: 648px; display: flex; justify-content: center; align-items: baseline; gap: 12px; }
+.km b { font-weight: 500; font-size: 214px; letter-spacing: -.055em; line-height: 1; font-variant-numeric: tabular-nums; }
+.km small { font-size: 60px; font-weight: 300; color: #ff3b1f; }
+.pantalla .datos { position: absolute; left: 32px; right: 32px; top: 874px; display: flex; border-top: 1px solid #333438; border-bottom: 1px solid #333438; padding: 14px 0; }
+.datos div { flex: 1; text-align: center; }
+.datos b { display: block; font-weight: 500; font-size: 58px; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.datos span { font-size: 27px; font-weight: 300; color: #ecece8; }
+.pantalla .vueltas { position: absolute; left: 36px; right: 36px; top: 1028px; }
+.vueltas p { margin: 0; height: 56px; display: flex; align-items: center; font-size: 31px; font-weight: 500; }
+.vueltas span { width: 180px; }
+.vueltas i { height: 12px; border-radius: 6px; background: linear-gradient(90deg, #7a2418, #ff3b1f); }
+.vueltas b { margin-left: auto; font-weight: 500; font-variant-numeric: tabular-nums; }
+.pantalla .ruta { position: absolute; left: 30px; top: 1220px; width: 664px; height: 236px; border-radius: 44px; background: #17181a; border: 1px solid #35363a; box-sizing: border-box; }
+.ruta img { position: absolute; left: 24px; top: 24px; width: 152px; height: 152px; }
+.ruta > div:nth-child(2) { position: absolute; left: 204px; top: 22px; }
+.ruta span { display: block; font-size: 27px; font-weight: 300; color: #ecece8; }
+.ruta b { display: block; font-size: 52px; font-weight: 500; letter-spacing: -.025em; line-height: 1.1; }
+.ruta em { display: block; font-style: normal; font-size: 34px; font-weight: 500; color: #ff3b1f; font-variant-numeric: tabular-nums; }
+.ruta .barra { position: absolute; left: 32px; right: 32px; bottom: 26px; height: 14px; border-radius: 7px; background: #303135; overflow: hidden; }
+.ruta .barra i { display: block; width: 77%; height: 100%; background: #ff3b1f; }
+
+/* Medalla */
+#med { perspective: 2600px; }
+#med .fondo-med { position: absolute; inset: 0; background: radial-gradient(75% 45% at 50% 42%, #2a2019, #0a0a0b 78%); }
+#med .rayos { position: absolute; left: -360px; top: -100px; width: 1800px; height: 1800px; border-radius: 50%; background: repeating-conic-gradient(from 3deg, rgba(255,214,150,.17) 0 3deg, transparent 6deg 14deg, rgba(255,214,150,.08) 17deg, transparent 22deg 30deg); -webkit-mask: radial-gradient(closest-side, #000 25%, transparent 78%); }
+#med .resplandor { position: absolute; left: 0; top: 260px; width: 1080px; height: 1080px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,196,110,.42), rgba(255,59,31,.16) 66%, transparent); }
+#med .trazo { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+#med .moneda { position: absolute; left: 100px; top: 262px; width: 880px; height: 880px; perspective: 2200px; }
+.giro { position: absolute; inset: 0; transform-style: preserve-3d; }
+.giro img { position: absolute; left: 0; top: 0; width: 880px; height: 880px; }
+.giro .canto { filter: brightness(.62) saturate(1.15); }
+.giro .fondo { filter: brightness(.3); }
+.barrido { position: absolute; inset: 6px; border-radius: 50%; overflow: hidden; mix-blend-mode: screen; }
+.barrido i { position: absolute; left: 0; top: -100px; width: 280px; height: 960px; background: linear-gradient(100deg, transparent, rgba(255,240,205,.55), transparent); }
+.polvo i { position: absolute; left: 0; top: 0; border-radius: 50%; background: #ffdca6; box-shadow: 0 0 10px 3px rgba(255,200,120,.55); }
+.extremo { position: absolute; opacity: 0; }
+.extremo b { display: block; font-weight: 500; font-size: 66px; letter-spacing: -.02em; }
+.extremo span { display: block; font-family: "Titulos", sans-serif; font-weight: 500; font-size: 46px; color: #ecece8; }
+.extremo.a { left: 112px; top: 1710px; }
+.extremo.b { right: 80px; top: 1614px; text-align: right; }
+
+/* Cierre: el anillo lo dibuja el lienzo; acá el logo (65 % del ancho), el punto y la frase */
+#fin .logo { position: absolute; left: 189px; top: 780px; width: 702px; display: flex; justify-content: space-between; font-weight: 300; font-size: 166px; line-height: 1; }
+#fin .logo span { display: block; opacity: 0; }
+#fin .punto { position: absolute; width: 64px; height: 64px; box-sizing: border-box; border: 5px solid rgba(255,59,31,.75); border-radius: 50%; opacity: 0; box-shadow: 0 0 30px rgba(255,59,31,.7); }
+#fin .punto i { position: absolute; left: 11px; top: 11px; width: 32px; height: 32px; border-radius: 50%; background: #ff3b1f; }
+.titular.firma { left: 0; width: 1080px; top: 1090px; text-align: center; font-size: 108px; }
+
+/* Sin rótulos chicos ni rayita; viñeta suave para que el cielo no se funda a negro */
+#regla { display: none; }
+#vin { background: radial-gradient(130% 80% at 50% 50%, transparent 62%, #00000070 100%); }
+
+/* sombra pareja arriba, solo bajo los títulos de montaña */
+#halo-t { position: absolute; left: 0; top: 0; width: 1080px; height: 760px; z-index: 10; opacity: 0; background: radial-gradient(ellipse 720px 340px at 360px 350px, rgba(8,12,20,.66), rgba(8,12,20,.34) 55%, transparent 100%); }
+/* aro exterior de la medalla, recortado de la misma imagen */
+#med .borde { position: absolute; left: 100px; top: 262px; width: 880px; height: 880px; opacity: 0; -webkit-mask: radial-gradient(circle closest-side, transparent 89.2%, #000 89.8%); }
