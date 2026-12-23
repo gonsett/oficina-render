@@ -1,0 +1,24 @@
+{
+  "imagenes": [
+    {
+      "archivo": "sillon-cenital.png",
+      "origen": "chatgpt",
+      "descripcion": "Un sillón de tres cuerpos tapizado en pana marrón tabaco, con apoyabrazos anchos, almohadones algo hundidos y respaldo alto bien visible. Entero, visto exactamente desde arriba (cenital), con el largo en horizontal y luz cálida lateral de estudio."
+    },
+    {
+      "archivo": "caja-camion-cenital.png",
+      "origen": "chatgpt",
+      "descripcion": "La caja de carga de un camión de fletes, vacía y sin techo, sin cabina: piso de madera gastada y paredes de chapa pintada gris oscuro con marcas de uso, abierta en el extremo trasero. Vista exactamente desde arriba (cenital), en vertical con la abertura hacia abajo, con luz cálida lateral."
+    },
+    {
+      "archivo": "placard-cenital.png",
+      "origen": "chatgpt",
+      "descripcion": "Un placard de madera maciza de dos puertas, acostado boca arriba para trasladarlo, con tiradores de metal y marcas leves de uso. Entero, visto exactamente desde arriba (cenital), con el largo en vertical y luz cálida lateral de estudio."
+    },
+    {
+      "archivo": "heladera-cenital.png",
+      "origen": "chatgpt",
+      "descripcion": "Una heladera blanca de dos puertas, algo usada, acostada sobre su parte trasera, con las puertas cerradas y las manijas a la vista. Entera, vista exactamente desde arriba (cenital), con el largo en vertical y luz cálida lateral de estudio."
+    }
+  ]
+}

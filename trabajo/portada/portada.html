@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="compositions/marca.css">
+<link rel="stylesheet" href="compositions/linea.css">
+<link rel="stylesheet" href="compositions/reel.css">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  #regla, .micro, .rotulo, #negro, #fuga, #paso, #flares, #chispas, .titular { display: none !important; }
+  #mundo { filter: brightness(1.12) !important; }
+  #velo { background: linear-gradient(180deg, #0f0e0c 0, rgba(15,14,12,.93) 25%, rgba(15,14,12,0) 33%, rgba(15,14,12,0) 82%, rgba(15,14,12,.5) 100%); }
+  #tapa { position: absolute; left: 64px; top: 270px; z-index: 20; font-size: 130px; font-weight: 600; line-height: 1; letter-spacing: -.05em; white-space: nowrap; }
+  #tapa span { display: block; color: #a59d91; }
+  #tapa span:first-child { color: #f3f0ea; }
+  #tapa span b { font-weight: 600; color: #ff6a33; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920"></div>
+<script src="compositions/linea.js"></script>
+<script src="compositions/reel.js"></script>
+<script>
+  document.getElementById('root').insertAdjacentHTML('beforeend', '<div id="tapa"><span>Llegaste y</span><span>no entraba todo<b>.</b></span></div>');
+  window.portadaLista = (async function () {
+    window.__timelines.main.seek(1.6, false); window.pinta(1.6); window.escenaPortada();
+    await document.fonts.ready;
+    await Promise.all(Array.from(document.images).map(function (i) { return i.decode().catch(function () {}); }));
+    await Promise.all(['vereda', 'camion-recto', 'chapa', 'sillon-v-golpe'].map(function (n) { var i = new Image(); i.src = 'compositions/img/' + n + '.webp'; return i.decode().catch(function () {}); }));
+  })();
+</script>
+</body>
+</html>

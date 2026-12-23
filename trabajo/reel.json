@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "c156b8e4-eafa-4c05-88ab-66860dec7155",
+  "marca": "estiba",
+  "fecha": "2026-12-18",
+  "concepto": {
+    "pilar": "todo_entra",
+    "hook_archetype": "historia",
+    "formato": "historia",
+    "tema": "La vereda del jueves rebobinada hasta el presupuesto a ojo del lunes",
+    "idea": "Arranca en la vereda donde no entraba todo y se rebobina hasta el mensaje del lunes, Son pocas cosas, entra en una camioneta. El culpable es el presupuesto a ojo. Estiba lo resuelve con la lista con medidas del cliente, la ocupación de la caja y el camión sugerido; al volver a la vereda, entra todo."
+  },
+  "hook": {
+    "texto": "Llegaste y no entraba todo.",
+    "segundos": 2
+  },
+  "duracion": 33,
+  "tomas": [
+    {
+      "desde": 0.0,
+      "hasta": 2.0,
+      "descripcion": "Gancho. Vista cenital de la caja de un camión: el respaldo de un sillón trabado contra la puerta corrediza, que no cierra. Título de un golpe en Geist 600, dos tonos: Llegaste y en hueso, no entraba todo. en gris cálido. Rótulo micro abajo: JUEVES 17:40 · VEREDA."
+    },
+    {
+      "desde": 2.0,
+      "hasta": 5.0,
+      "descripcion": "Rebobinado. La escena retrocede con desenfoque y el rótulo mono corre hacia atrás, de JUEVES 17:40 a LUNES 21:12. Suenan los bips reales de un camión en reversa. Nada se apura: el reloj frena de golpe en el lunes."
+    },
+    {
+      "desde": 5.0,
+      "hasta": 9.0,
+      "descripcion": "Donde empezó. Tarjeta #171512 con un chat: una burbuja del cliente dice Son pocas cosas, entra todo en una camioneta, y abajo una foto borrosa de un rincón. Rótulo micro: AHÍ EMPEZÓ. Una vibración real de celular sobre madera cuando entra la burbuja."
+    },
+    {
+      "desde": 9.0,
+      "hasta": 12.0,
+      "descripcion": "El giro. Pantalla limpia, título en dos pesos centrado en la mitad baja: El problema no fue el camión. en hueso liviano, Fue el presupuesto a ojo. en Geist 600 con a ojo en naranja. Destello suave en el corte."
+    },
+    {
+      "desde": 12.0,
+      "hasta": 16.0,
+      "descripcion": "Pantalla de la app: el cliente arma su lista desde tu link. Cada renglón entra con su medida en mono: Placard 1,80 × 0,60, Sillón 3 cuerpos, Heladera, Cajas × 20. Un toque de pantalla grabado por renglón.",
+      "pantalla": "lista-medidas"
+    },
+    {
+      "desde": 16.0,
+      "hasta": 20.0,
+      "descripcion": "Pantalla de la app: vista cenital de la caja de una camioneta. Cada mueble de la lista cae como un bloque y se acomoda; la barra de ocupación sube en mono 38 %, 64 %, 81 % y se pasa a 103 % en naranja.",
+      "pantalla": "ocupacion-caja"
+    },
+    {
+      "desde": 20.0,
+      "hasta": 23.0,
+      "descripcion": "Pantalla de la app: aviso sobrio en tarjeta #171512, No entra en una camioneta. Va camión de 3 m. La caja se alarga en la vista cenital, los bloques se reacomodan y la barra baja a 78 %.",
+      "pantalla": "camion-sugerido"
+    },
+    {
+      "desde": 23.0,
+      "hasta": 26.0,
+      "descripcion": "Pantalla de la app: la reserva le llega al fletero con todo definido. Jueves 9 h · Camión 3 m · 24 bultos · 2.º piso. Golpe seco de confirmación.",
+      "pantalla": "reserva-definida"
+    },
+    {
+      "desde": 26.0,
+      "hasta": 29.0,
+      "descripcion": "Vuelta a la vereda. Misma vista cenital del gancho, ahora con el camión de 3 m: el sillón entra y la puerta corrediza cierra entera, grabación real de punta a punta. Rótulo micro: JUEVES 9:20 · VEREDA. Título en dos pesos: Llegaste / y entró todo."
+    },
+    {
+      "desde": 29.0,
+      "hasta": 33.0,
+      "descripcion": "Cierre en negro cálido. El logo de Estiba se arma con tres golpes y un clac y la palabra entra con un impacto. Debajo, en Geist, Armá tu link en Estiba, y en mono, @estiba.fletes. Fundido a negro."
+    }
+  ],
+  "voz": {
+    "texto": "Llegaste y no entraba todo. Pero el problema no empezó en la vereda. Empezó el lunes a la noche, con un mensaje: son pocas cosas, entra en una camioneta. Ahí presupuestaste a ojo. Con Estiba, tu cliente arma su lista con medidas antes de pedirte nada. Ves cuánto ocupa la carga en tu caja y, si se pasa, te avisa qué camión va. La reserva te llega con todo definido. Así, el jueves llegás y entra todo. Armá tu link en Estiba."
+  },
+  "posteo": {
+    "texto": "Todos los que hacemos fletes conocemos esa vereda. Te dijeron que eran pocas cosas, que entraba en una camioneta, y cuando llegás aparece el placard, el sillón de tres cuerpos y veinte cajas más.\n\nEl problema casi nunca es el camión. Es el presupuesto que se pasó a ojo el lunes a la noche por WhatsApp.\n\nCon Estiba tu cliente arma la lista con medidas desde tu link, ve cuánto ocupa en la caja y, si no entra, le aparece el camión que va. A vos te llega la reserva con todo definido: día, camión y bultos. Llegás sabiendo qué subís.\n\nArmá tu link y probalo en el próximo flete. Te espero en @estiba.fletes\n\n#fletes #fleteros #mudanzas",
+    "hashtags": [
+      "#fletes",
+      "#fleteros",
+      "#mudanzas"
+    ]
+  },
+  "render": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 60
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "archivos": [
+    {
+      "archivo": "sonido/mezcla.wav",
+      "tipo": "mezcla",
+      "fuente": "src/mezclar.mjs desde sonido/GOLPES.json",
+      "licencia": "la de cada componente"
+    },
+    {
+      "archivo": "sonido/voz/voz.wav",
+      "tipo": "voz",
+      "fuente": "voz de la marca (estación voz)",
+      "licencia": "propia"
+    },
+    {
+      "archivo": "sonido/musica/mk726-uplifting-bass.mp3",
+      "tipo": "musica",
+      "fuente": "Mixkit 726",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2930.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2930",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1523-puerta-corrediza-pesada.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1523",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2908-impacto-trailer.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2908",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2177-metal-golpe-corto.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2177",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk196-puerta-cierra-fuerte.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 196",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1474.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1474",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1077-camion-reversa-bips.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1077",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1484.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1484",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2182-madera-golpe.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2182",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2858-traba-metalica.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2858",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1530-papel-desliza.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1530",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/fs-vibra.mp3",
+      "tipo": "sfx",
+      "fuente": "https://freesound.org/s/515295/",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2354.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2354",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1492.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1492",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1143-impacto-grave-whoosh.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1143",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1490.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1490",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    }
+  ]
+}
