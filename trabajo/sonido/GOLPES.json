@@ -1,0 +1,224 @@
+{
+ "duracion": 36,
+ "voz": [
+  {
+   "en": 0.35,
+   "desde": 0.0,
+   "dur": 1.72
+  },
+  {
+   "en": 3.35,
+   "desde": 1.74,
+   "dur": 1.3
+  },
+  {
+   "en": 7.0,
+   "desde": 3.1,
+   "dur": 2.68
+  },
+  {
+   "en": 13.0,
+   "desde": 5.86,
+   "dur": 3.16
+  },
+  {
+   "en": 25.0,
+   "desde": 9.08,
+   "dur": 0.92
+  },
+  {
+   "en": 29.1,
+   "desde": 10.04,
+   "dur": 1.6
+  },
+  {
+   "en": 33.2,
+   "desde": 12.32,
+   "dur": 1.58
+  }
+ ],
+ "musica": [
+  {
+   "archivo": "musica/above-the-sky_heroica-entra-a-los-4s_fs716385.mp3",
+   "en": 7.0,
+   "desde": 0,
+   "dur": 29,
+   "db": -9,
+   "entra": 0.6,
+   "sale": 2.2
+  }
+ ],
+ "efectos": [
+  {
+   "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3",
+   "en": 0.0,
+   "desde": 0,
+   "dur": 1.3,
+   "db": -13,
+   "filtro": "lowpass=f=320"
+  },
+  {
+   "archivo": "sfx/amb-lluvia_real.ogg",
+   "en": 0.0,
+   "desde": 3,
+   "dur": 3.7,
+   "db": 5,
+   "filtro": "lowpass=f=1700,highpass=f=180"
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 0.05,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -12
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 1.6,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -16,
+   "filtro": "lowpass=f=2500"
+  },
+  {
+   "archivo": "sfx/mk1471-whoosh-viento.mp3",
+   "en": 3.05,
+   "desde": 0,
+   "dur": 1.5,
+   "db": -8
+  },
+  {
+   "archivo": "sfx/mk2658-viento-ambiente.mp3",
+   "en": 3.4,
+   "desde": 3,
+   "dur": 8.0,
+   "db": -13,
+   "filtro": "lowpass=f=1100"
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 6.35,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk535-pasos-crujientes.mp3",
+   "en": 6.7,
+   "desde": 0.5,
+   "dur": 4.3,
+   "db": -7,
+   "filtro": "lowpass=f=3200"
+  },
+  {
+   "archivo": "sfx/mk2354.mp3",
+   "en": 8.25,
+   "desde": 0,
+   "dur": 0.9,
+   "db": -5
+  },
+  {
+   "archivo": "sfx/mk1471-whoosh-viento.mp3",
+   "en": 10.55,
+   "desde": 0,
+   "dur": 1.5,
+   "db": -7
+  },
+  {
+   "archivo": "sfx/mk2658-viento-ambiente.mp3",
+   "en": 11.0,
+   "desde": 16,
+   "dur": 13.5,
+   "db": -11
+  },
+  {
+   "archivo": "sfx/mk535-pasos-crujientes.mp3",
+   "en": 12.4,
+   "desde": 2,
+   "dur": 6.6,
+   "db": -17,
+   "filtro": "lowpass=f=2400"
+  },
+  {
+   "archivo": "sfx/mk535-pasos-crujientes.mp3",
+   "en": 19.0,
+   "desde": 1,
+   "dur": 6.6,
+   "db": -17,
+   "filtro": "lowpass=f=2400"
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 13.9,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 16.7,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 19.6,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 22.25,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -19
+  },
+  {
+   "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3",
+   "en": 23.85,
+   "desde": 0,
+   "dur": 3.5,
+   "db": -9
+  },
+  {
+   "archivo": "sfx/mk2658-viento-ambiente.mp3",
+   "en": 24.6,
+   "desde": 30,
+   "dur": 7.8,
+   "db": -17,
+   "filtro": "lowpass=f=1600"
+  },
+  {
+   "archivo": "sfx/mk1471-whoosh-viento.mp3",
+   "en": 28.1,
+   "desde": 0,
+   "dur": 1.5,
+   "db": -12
+  },
+  {
+   "archivo": "sfx/amb-lluvia_real.ogg",
+   "en": 28.6,
+   "desde": 10,
+   "dur": 4.2,
+   "db": 2,
+   "filtro": "lowpass=f=1100,highpass=f=150"
+  },
+  {
+   "archivo": "sfx/mk1461-whoosh-viento-corto.mp3",
+   "en": 32.55,
+   "desde": 0,
+   "dur": 1.4,
+   "db": -15
+  },
+  {
+   "archivo": "sfx/mk490-latido-unico.mp3",
+   "en": 33.9,
+   "desde": 0,
+   "dur": 0.9,
+   "db": -9,
+   "filtro": "lowpass=f=900"
+  }
+ ]
+}

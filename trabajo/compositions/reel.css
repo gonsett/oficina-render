@@ -1,0 +1,52 @@
+/* Escena del reel */
+@font-face { font-family: "Titulos"; src: url(fonts/gs-400.woff2) format("woff2"); font-weight: 400; }
+:root { --peso-liviano: 400; }
+.velo-fuerte { position: absolute; left: 0; width: 1080px; top: 1180px; height: 740px; z-index: 10; opacity: 0;
+  background: linear-gradient(180deg, transparent 0, rgba(10,10,11,.6) 24%, rgba(10,10,11,.82) 45%, rgba(10,10,11,.7) 100%); }
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+#root .titular { left: 0; width: 1080px; text-align: center; }
+#root .titular span { padding-right: 0; text-shadow: none; filter: none; }
+.velo-txt { position: absolute; left: 0; width: 1080px; top: 1220px; height: 700px; z-index: 10; opacity: 0;
+  background: linear-gradient(180deg, transparent 0, rgba(10,10,11,.62) 34%, rgba(10,10,11,.78) 70%, rgba(10,10,11,.5) 100%); }
+#root .micro { font-size: 30px; top: 214px; color: #f4f4f2; text-shadow: 0 2px 12px #000; }
+
+/* celular de titanio con la pantalla de la app */
+#cel { position: absolute; z-index: 9; left: 27px; top: 355px; width: 1024px; height: 1536px; opacity: 0; }
+#cel > img { position: absolute; left: 0; top: 0; width: 1024px; height: 1536px; clip-path: inset(45px 150px 58px 150px round 112px);
+  filter: drop-shadow(0 0 1px #000); }
+#cel .sombra { position: absolute; left: 158px; top: 45px; width: 710px; height: 1433px; border-radius: 112px; box-shadow: 0 40px 140px 30px rgba(0,0,0,.85), 0 0 70px rgba(150,175,230,.22); }
+#app { position: absolute; left: 190px; top: 80px; width: 658px; height: 1370px; border-radius: 82px; overflow: hidden; color: #f4f4f2;
+  background: linear-gradient(180deg, #17181a 0, #0d0e10 40%, #0a0a0b 100%); font-family: "Titulos", sans-serif; font-weight: 500; }
+#app * { position: absolute; white-space: nowrap; margin: 0; }
+#app b, #app i { font-style: normal; font-weight: 500; }
+#app .hora { left: 58px; top: 30px; font-size: 30px; }
+#app .senal { right: 50px; top: 30px; font-size: 26px; }
+#app .est { left: 36px; top: 108px; font-size: 48px; letter-spacing: -.02em; }
+#app .fecha { left: 36px; top: 170px; font-size: 30px; color: #c9c9c6; }
+#app .ok { right: 36px; top: 116px; width: 72px; height: 72px; border-radius: 50%; background: #ff3b1f; }
+#app .ok svg { left: 0; top: 0; }
+#app .km { left: 30px; top: 216px; font-size: 190px; letter-spacing: -.055em; line-height: 1; font-variant-numeric: tabular-nums; }
+#app .km i { position: static; font-size: 56px; color: #ff3b1f; letter-spacing: -.02em; margin-left: 14px; }
+#app .dato { top: 424px; font-size: 50px; font-variant-numeric: tabular-nums; }
+#app .dato i { left: 0; top: 62px; font-size: 25px; color: #a9a9a6; }
+#app .tarjeta { left: 22px; top: 536px; width: 614px; height: 800px; border-radius: 40px; background: #17181a; border: 1px solid rgba(244,244,242,.13); }
+#app .tarjeta .tit { left: 30px; top: 26px; font-size: 41px; letter-spacing: -.02em; }
+#app .tarjeta .sub { left: 30px; top: 80px; font-size: 26px; color: #a9a9a6; }
+#app .tarjeta svg { left: 0; top: 118px; }
+#app .tot { left: 30px; top: 610px; font-size: 76px; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+#app .tot i { position: static; font-size: 32px; color: #c9c9c6; letter-spacing: 0; margin-left: 10px; }
+#app .mas { right: 30px; top: 640px; font-size: 36px; color: #ff3b1f; }
+#app .barra { left: 30px; top: 708px; width: 554px; height: 16px; border-radius: 8px; background: #34363a; }
+#app .barra i { left: 0; top: 0; height: 16px; border-radius: 8px; background: #ff3b1f; box-shadow: 0 0 18px rgba(255,59,31,.8); }
+#app .pie { left: 30px; top: 746px; font-size: 29px; color: #ecece8; }
+
+/* nombres de los pasos */
+.paso { position: absolute; z-index: 10; opacity: 0; text-align: center; transform: translateX(-50%); white-space: nowrap; }
+.paso b { display: block; font-weight: 500; font-size: 78px; letter-spacing: -.035em; line-height: 1; text-shadow: 0 3px 8px rgba(0,0,0,.9), 0 0 36px rgba(0,0,0,.85); }
+.paso i { display: inline-block; margin-top: 14px; font-style: normal; font-family: "Micro", monospace; font-size: 30px; letter-spacing: .08em; padding: 8px 20px; border-radius: 30px; background: rgba(10,10,11,.82); border: 2px solid #ff3b1f; }
+
+/* cierre */
+#firma { position: absolute; left: 0; top: 0; z-index: 11; }
+#arroba { position: absolute; z-index: 12; left: 0; width: 1080px; top: 860px; text-align: center; font-family: "Micro", monospace; font-size: 36px; letter-spacing: .14em; color: #f4f4f2; opacity: 0; }
+#root .titular { filter: drop-shadow(0 3px 10px rgba(0,0,0,.75)); }
+.paso::before { content: ''; position: absolute; left: -110px; right: -110px; top: -60px; bottom: -60px; z-index: -1; background: radial-gradient(closest-side, rgba(10,10,11,.62), rgba(10,10,11,.34) 55%, transparent); }

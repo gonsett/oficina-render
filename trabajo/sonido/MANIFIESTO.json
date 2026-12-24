@@ -1,0 +1,70 @@
+{
+  "archivos": [
+    {
+      "archivo": "sonido/mezcla.wav",
+      "tipo": "mezcla",
+      "fuente": "src/mezclar.mjs desde sonido/GOLPES.json",
+      "licencia": "la de cada componente"
+    },
+    {
+      "archivo": "sonido/voz/voz.wav",
+      "tipo": "voz",
+      "fuente": "voz de la marca (estación voz)",
+      "licencia": "propia"
+    },
+    {
+      "archivo": "sonido/musica/above-the-sky_heroica-entra-a-los-4s_fs716385.mp3",
+      "tipo": "musica",
+      "fuente": "https://freesound.org/s/716385/",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1143-impacto-grave-whoosh.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1143",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/amb-lluvia_real.ogg",
+      "tipo": "sfx",
+      "fuente": "Wikimedia Commons «Rain (1).ogg»",
+      "licencia": "Dominio público"
+    },
+    {
+      "archivo": "sonido/sfx/mk1461-whoosh-viento-corto.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1461",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1471-whoosh-viento.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1471",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2658-viento-ambiente.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2658",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk535-pasos-crujientes.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 535",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2354.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2354",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk490-latido-unico.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 490",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    }
+  ]
+}

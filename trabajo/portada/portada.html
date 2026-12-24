@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:GS;font-weight:300;src:url(../compositions/fonts/gs-300.woff2)}
+@font-face{font-family:GS;font-weight:500;src:url(../compositions/fonts/gs-500.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0a0b;color:#f4f4f2;font-family:GS,sans-serif;text-align:center}
+canvas,div,h1,p{position:absolute;left:0}
+canvas{top:0;width:1080px;height:1920px;-webkit-mask-image:radial-gradient(560px 600px at 540px 810px,#000 72%,transparent 100%);mask-image:radial-gradient(560px 600px at 540px 810px,#000 72%,transparent 100%)}
+.marca{top:268px;width:100%;font-weight:500;font-size:48px;letter-spacing:.42em;padding-left:.42em}
+.marca i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff3b1f;box-shadow:0 0 22px #ff3b1f;margin-left:-6px}
+h1{top:1215px;width:100%;font-weight:500;font-size:142px;line-height:1;letter-spacing:-.045em;white-space:nowrap}
+h1 span{display:block}
+h1 em{font-style:normal;color:#ff3b1f}
+p{top:1560px;width:100%;font-weight:500;font-size:44px;line-height:1.3;color:#ecece8}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+</head>
+<body>
+<canvas id="lienzo" width="1080" height="1920"></canvas>
+<div class="marca">TAIVAL<i></i></div>
+<h1><span>Rodeaste</span><span><em>las Dolomitas.</em></span></h1>
+<p>Tus kilómetros de barrio, en Italia.</p>
+<script src="../compositions/img/terreno.js"></script>
+<script src="../compositions/lienzo.js"></script>
+<script>
+window.portadaLista = document.fonts.ready.then(function () { window.lienzoMedalla(); return new Promise(function (ok) { requestAnimationFrame(function () { window.lienzoMedalla(); ok(true); }); }); });
+</script>
+</body>
+</html>
