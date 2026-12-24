@@ -1,0 +1,30 @@
+{
+  "imagenes": [
+    {
+      "archivo": "sobre-cerrado.png",
+      "origen": "biblioteca",
+      "descripcion": "Sobre de algodón marfil cerrado con lacre miel. Apoyo o respaldo: el aguinaldo que llega."
+    },
+    {
+      "archivo": "lacre-partido.png",
+      "origen": "biblioteca",
+      "descripcion": "Lacre miel partido en dos con esquirlas. Apoyo o respaldo: el corte."
+    },
+    {
+      "archivo": "sobre-abierto.png",
+      "origen": "biblioteca",
+      "descripcion": "El mismo sobre abierto y vacío. Apoyo o respaldo: el reparto."
+    },
+    {
+      "archivo": "sobre-plegado.png",
+      "origen": "biblioteca",
+      "descripcion": "El sobre vacío plegado en cuatro. Apoyo o respaldo: el 2 de enero sin nada."
+    },
+    {
+      "archivo": "cinta-raso.png",
+      "origen": "chatgpt",
+      "descripcion": "Un solo tramo largo de cinta de raso color miel (#D6A548), plana, tensa y perfectamente horizontal, con la trama del raso visible, orillos finos, un brillo suave a lo largo del filo y los dos extremos enteros con un leve deshilachado; sin moño, sin carretel y sin tijera. Foto macro fotorrealista de "
+    }
+  ],
+  "nota": "La biblioteca no tiene la cinta de raso (protagonista de GUION.md): va en PEDIDO.json. Tampoco hay tijera y el cupo de este reel es de una imagen: el corte se resuelve en el motion graphics (la cinta se separa) con el sonido real de tijera. El moño de la toma 24,5-29 s no sale de una cinta recta: resolverlo en la composición, con la cinta rodeando la tarjeta de Metas. Los sobres no están en el guion; son apoyo opcional o respaldo si la cinta no llega."
+}

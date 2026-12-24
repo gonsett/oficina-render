@@ -1,0 +1,88 @@
+{
+  "archivos": [
+    {
+      "archivo": "sonido/mezcla.wav",
+      "tipo": "mezcla",
+      "fuente": "src/mezclar.mjs desde sonido/GOLPES.json",
+      "licencia": "la de cada componente"
+    },
+    {
+      "archivo": "sonido/voz/voz.wav",
+      "tipo": "voz",
+      "fuente": "voz de la marca (estación voz)",
+      "licencia": "propia"
+    },
+    {
+      "archivo": "sonido/musica/uplifting-dramatic_subida-lenta-emotiva_fs608811.mp3",
+      "tipo": "musica",
+      "fuente": "https://freesound.org/s/608811/",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2857-traba-toque.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2857",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1104-pagina-pasa.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1104",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1461-whoosh-viento-corto.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1461",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1471-whoosh-viento.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1471",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1530-papel-desliza.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1530",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk490-latido-unico.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 490",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1060-tic.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1060 (recortado)",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1993-monedas-tintinean.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1993",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2531-teclado-laptop.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2531",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2841-cajero-tecla.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2841",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2385-papel-arruga.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2385",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    }
+  ]
+}

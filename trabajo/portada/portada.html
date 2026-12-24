@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../compositions/marca.css">
+<style>
+html, body { margin: 0; background: #0b0906; }
+#p { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #0b0906; color: #fbf6ec; font-family: "Titulos", sans-serif; }
+canvas { position: absolute; left: 0; top: 0; }
+h1 { position: absolute; left: 70px; top: 412px; margin: 0; font-weight: 400; font-size: 174px; line-height: 1; letter-spacing: -.045em; white-space: nowrap; }
+h1 span { display: block; } h1 .m { color: #d6a548; font-weight: 600; }
+.regla { position: absolute; left: 70px; right: 70px; top: 316px; height: 1px; background: rgba(251,246,236,.4); }
+.micro { position: absolute; top: 336px; font-family: "Micro", monospace; font-size: 26px; letter-spacing: .18em; color: rgba(251,246,236,.75); white-space: nowrap; }
+.pie { position: absolute; left: 70px; top: 1566px; font-family: "Micro", monospace; font-size: 30px; letter-spacing: .24em; color: #e2c47e; white-space: nowrap; }
+#grano { position: absolute; inset: 0; background: url(../compositions/grano.png); opacity: .07; mix-blend-mode: overlay; }
+</style>
+</head>
+<body>
+<div id="p">
+  <canvas id="c" width="1080" height="1920"></canvas>
+  <div class="regla"></div><div class="micro" style="left:70px">● CAUDAL</div><div class="micro" style="right:70px">AGUINALDO</div>
+  <h1><span>¿Cuánto te</span><span>queda el</span><span class="m">2 de enero?</span></h1>
+  <div class="pie">DICIEMBRE LO CORTA EN PEDAZOS</div>
+  <div id="grano"></div>
+</div>
+<script src="../compositions/img/raso-tex.js"></script>
+<script src="../compositions/cinta.js"></script>
+<script>
+  // el corte, enorme: las dos puntas deshilachadas, cortadas por los bordes
+  (function () {
+    var dibujar = window.Cinta(document.getElementById('c'));
+    var PI = Math.PI, W = 430;
+    function sm(a, b, x) { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); }
+    // cada mitad entra desde un borde y termina en el corte; misma luz en las dos
+    // pl: tabla doblada sobre sí misma (avanza, vuelve 'B' px por encima y sigue), en diagonal
+    function mitad(x0, y0, x1, y1, comba, uo, giro, pl, fib) {
+      var dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L;
+      var sx = -uy, sy = ux; if (sy < 0) { sx = -sx; sy = -sy; }
+      var R = 19, vuelta = PI * R, B = pl ? pl.B : 0, largo = L + (pl ? 2 * B + 2 * vuelta : 0);
+      function corte(v) { return pl.a + pl.k * (v - .5); }
+      function tramo(a, v) {
+        if (!pl) return [a, 0, 0];
+        var c = corte(v), e = a - c;
+        if (e <= 0) return [a, 0, 0];
+        if (e < vuelta) { var t = e / R; return [c + R * Math.sin(t), R * (1 - Math.cos(t)), 1]; }
+        if (e < vuelta + B) return [c - (e - vuelta), 2 * R, 2];
+        if (e < 2 * vuelta + B) { var t2 = (e - vuelta - B) / R; return [c - B - R * Math.sin(t2), 2 * R + R * (1 - Math.cos(t2)), 3]; }
+        var f = e - 2 * vuelta - B; return [c - B + f, 4 * R - 2.4 * R * sm(30, 260, f), 4];
+      }
+      return { w: W, w0: W, N: 620, M: 90, uo: uo, gl: .72, fr1: 74, fib: fib,
+        surf: function (s, v) {
+          var a = s * largo, q = tramo(a, v), x = q[0], p = x / L, k = (v - .5) * W;
+          var onda = 46 * Math.sin(p * 5.2 + .4 + (v - .5) * 1.5) * (1 - .4 * p) + 17 * Math.sin(p * 11 + v * 4.2 + uo * 9) * sm(.2, .8, v);
+          var tw = giro * Math.sin(p * 4.4 + .3), ct = Math.cos(tw), st = Math.sin(tw);
+          return [x0 + ux * x + sx * k * ct, y0 + uy * x + sy * k * ct + comba * Math.sin(PI * p), onda + k * st * .5 + q[1] + Math.sin(v * PI) * 30];
+        },
+        ao: function (s, v) {
+          var a = s * largo;
+          if (!pl) { var z = a / L - .5 - .12 * (v - .5); return 1 - .26 * Math.exp(-z * z / .0016); }
+          var c = corte(v), e = a - c;
+          // sombra propia del pliegue sobre la capa de abajo, y el canto que dobla
+          if (e <= 0) return 1 - .68 * Math.exp(-Math.max(0, c - B - R - a) / 46);
+          if (e < vuelta + B) return .4;
+          if (e < 2 * vuelta + B) return .82;
+          return 1;
+        } };
+    }
+    var fib = { len: 92, larga: 1.8, n: 1.5, dentro: 12, grosor: 2.6, caida: .24, abre: .5, enredo: .16 };
+    var izq = mitad(-300, 1180, 466, 1286, 92, .15, .45, null, fib);
+    var der = mitad(1380, 1340, 634, 1262, -84, .62, -.3, { a: 585, k: 190, B: 100 }, fib);
+    dibujar([izq, der]);
+  })();
+  window.portadaLista = document.fonts.ready;
+</script>
+</body>
+</html>
