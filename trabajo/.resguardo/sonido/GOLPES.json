@@ -1,0 +1,37 @@
+{
+ "duracion": 36,
+ "voz": [
+  { "en": 2.2, "desde": 0.0, "dur": 2.42 },
+  { "en": 4.75, "desde": 2.46, "dur": 2.96 },
+  { "en": 8.0, "desde": 5.5, "dur": 2.1 },
+  { "en": 10.4, "desde": 7.9, "dur": 2.65 },
+  { "en": 14.4, "desde": 10.85, "dur": 2.55 },
+  { "en": 18.6, "desde": 13.7, "dur": 3.18 },
+  { "en": 26.85, "desde": 17.0, "dur": 2.2 },
+  { "en": 31.2, "desde": 19.25, "dur": 0.96 }
+ ],
+ "musica": [
+  { "archivo": "musica/above-the-sky_heroica-entra-a-los-4s_fs716385.mp3", "en": 9.5, "desde": 0.0, "dur": 22.0, "db": -15, "entra": 1.0, "sale": 1.4 },
+  { "archivo": "musica/above-the-sky_heroica-entra-a-los-4s_fs716385.mp3", "en": 30.6, "desde": 29.0, "dur": 5.4, "db": -12, "entra": 1.0, "sale": 1.6 }
+ ],
+ "efectos": [
+  { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 0.0, "desde": 3.0, "dur": 7.6, "db": -26, "filtro": "lowpass=f=900" },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 1.19, "desde": 3.24, "dur": 0.34, "db": -9, "filtro": "highpass=f=180" },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 1.55, "desde": 5.96, "dur": 6.0, "db": -21, "filtro": "highpass=f=150,lowpass=f=4200" },
+  { "archivo": "sfx/mk2232-respiracion-fuerte.mp3", "en": 2.6, "desde": 0.0, "dur": 4.6, "db": -23, "filtro": "lowpass=f=3000" },
+  { "archivo": "sfx/mk1274-pasos-rapidos-ruta.mp3", "en": 7.5, "desde": 11.9, "dur": 5.0, "db": -27, "filtro": "lowpass=f=1400,aecho=0.8:0.6:90:0.3" },
+  { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 7.2, "desde": 12.0, "dur": 6.6, "db": -19 },
+  { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 7.0, "desde": 0.0, "dur": 1.45, "db": -15 },
+  { "archivo": "sfx/mk2908-impacto-trailer.mp3", "en": 12.1, "desde": 0.0, "dur": 3.6, "db": -13, "filtro": "lowpass=f=3200" },
+  { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 13.2, "desde": 18.0, "dur": 13.4, "db": -16 },
+  { "archivo": "sfx/mk535-pasos-crujientes.mp3", "en": 13.5, "desde": 0.0, "dur": 7.5, "db": -15, "filtro": "highpass=f=120,lowpass=f=6000" },
+  { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 20.55, "desde": 0.0, "dur": 1.39, "db": -15 },
+  { "archivo": "sfx/mk2354.mp3", "en": 21.98, "desde": 0.0, "dur": 1.0, "db": -7 },
+  { "archivo": "sfx/fs-vibra.mp3", "en": 21.98, "desde": 0.0, "dur": 1.0, "db": -18 },
+  { "archivo": "sfx/mk1076-bip-listo.mp3", "en": 24.08, "desde": 0.0, "dur": 1.2, "db": -22 },
+  { "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3", "en": 26.35, "desde": 0.0, "dur": 3.5, "db": -10 },
+  { "archivo": "sfx/mk2427-brisa-arboles.mp3", "en": 26.5, "desde": 3.0, "dur": 4.2, "db": -28 },
+  { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 30.2, "desde": 0.0, "dur": 1.39, "db": -13 },
+  { "archivo": "sfx/mk490-latido-unico.mp3", "en": 33.02, "desde": 0.0, "dur": 1.1, "db": -11 }
+ ]
+}

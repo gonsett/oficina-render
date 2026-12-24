@@ -1,0 +1,59 @@
+/* Escena del reel «Todo quieto, menos tú» */
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 1; }
+#techo { height: 800px; }
+#piso { position: absolute; left: 0; bottom: 0; width: 1080px; height: 640px; z-index: 10; opacity: 0; background: linear-gradient(0deg, rgba(10,10,11,.92) 6%, rgba(10,10,11,.6) 45%, transparent); }
+.titular { filter: drop-shadow(0 4px 26px rgba(10,10,11,.75)); }
+.titular span:first-child { font-weight: 500; font-size: .8em; }
+.titular em { -webkit-text-stroke: 1.4px var(--texto); }
+.titular em.acento { -webkit-text-stroke-color: var(--acento); }
+.titular.centro { left: 0; width: 1080px; text-align: center; }
+
+#contador { position: absolute; right: 70px; bottom: 210px; z-index: 12; text-align: right; opacity: 0; font-family: "Titulos", sans-serif; }
+#contador .n { display: flex; align-items: baseline; justify-content: flex-end; gap: 18px; }
+#contador b { font-weight: 500; font-size: 230px; line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+#contador span { font-weight: 500; font-size: 80px; color: #f4f4f2; }
+#contador::before { content: ""; position: absolute; z-index: -1; right: -70px; bottom: -210px; width: 1000px; height: 800px; background: radial-gradient(100% 100% at 100% 100%, rgba(10,10,11,.88) 0, rgba(10,10,11,.72) 38%, rgba(10,10,11,.34) 68%, transparent 100%); }
+#contador b, #contador span, #contador small { text-shadow: 0 2px 18px rgba(10,10,11,.85); }
+#contador small { display: block; font-size: 42px; color: #ecece8; margin-top: 6px; }
+
+#celular { z-index: 8; opacity: 0; }
+#tel { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 930px; }
+#marco { position: absolute; left: 44.3px; top: 183px; width: 993.3px; height: 1490px; filter: drop-shadow(26px 30px 44px rgba(5,8,16,.75)) drop-shadow(-5px 0 14px rgba(255,59,31,.45)); }
+#pantalla { position: absolute; left: 220px; top: 262px; width: 640px; height: 1331px; border-radius: 68px; overflow: hidden; background: #0a0a0b; color: #f4f4f2; font-family: "Titulos", sans-serif; }
+#pantalla > * { position: absolute; box-sizing: border-box; }
+#pantalla .estado { left: 48px; right: 44px; top: 24px; display: flex; justify-content: space-between; font-size: 28px; font-weight: 500; }
+#pantalla .bat { width: 44px; height: 21px; border: 2px solid #ecece8; border-radius: 6px; margin-top: 5px; position: relative; } #pantalla .bat u { position: absolute; left: 3px; top: 3px; bottom: 3px; width: 28px; background: #ecece8; border-radius: 2px; }
+#pantalla .cab { left: 36px; right: 34px; top: 92px; display: flex; justify-content: space-between; align-items: center; }
+#pantalla .wm { font-size: 44px; font-weight: 300; letter-spacing: .24em; } #pantalla .wm em { font-style: normal; position: relative; } #pantalla .wm em::after { content: ""; position: absolute; left: 11px; top: -5px; width: 10px; height: 10px; border-radius: 50%; background: #ff3b1f; }
+#pantalla .pill { border: 1px solid #ffffff2e; border-radius: 40px; padding: 12px 26px; font-size: 27px; font-weight: 500; } #pantalla .pill s { display: inline-block; width: 13px; height: 13px; border-radius: 50%; background: #ff3b1f; margin-right: 11px; }
+#pantalla .tabs { left: 36px; top: 178px; display: flex; gap: 6px; border: 1px solid #ffffff22; border-radius: 40px; padding: 6px; z-index: 2; background: #0a0a0b; }
+#pantalla .tabs > * { font-style: normal; font-size: 27px; font-weight: 500; padding: 10px 28px; border-radius: 30px; } #pantalla .tabs b { background: #f4f4f2; color: #0a0a0b; }
+#mapa { left: 0; top: 232px; }
+#pantalla .ruta { left: 38px; top: 678px; font-size: 27px; font-weight: 500; color: #ecece8; letter-spacing: .02em; }
+#pantalla .num { left: 34px; top: 712px; display: flex; align-items: baseline; gap: 18px; white-space: nowrap; } #pantalla .num strong { font-weight: 300; font-size: 172px; line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums; } #pantalla .num span { font-size: 34px; font-weight: 500; color: #ecece8bb; }
+#pantalla .barra { left: 38px; right: 38px; top: 912px; height: 6px; background: #ffffff24; border-radius: 3px; } #pantalla .barra i { position: absolute; left: 0; top: 0; bottom: 0; background: #ff3b1f; box-shadow: 0 0 14px #ff3b1f; } #pantalla .barra u { position: absolute; top: -8px; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #ff3b1f; border: 4px solid #f4f4f2; box-sizing: border-box; }
+#pantalla .ext { left: 38px; right: 38px; top: 932px; display: flex; justify-content: space-between; font-size: 24px; color: #ecece8aa; font-weight: 500; }
+#pantalla .act { left: 28px; right: 28px; top: 984px; background: #17181a; border: 1px solid #ffffff18; border-radius: 32px; padding: 22px 28px; opacity: 0; }
+#pantalla .act .f { display: flex; justify-content: space-between; align-items: baseline; } #pantalla .act .f b { font-size: 33px; font-weight: 500; } #pantalla .act .f span { font-size: 25px; color: #ecece8aa; }
+#pantalla .act .d { display: flex; margin-top: 12px; } #pantalla .act p { margin: 0; flex: 1; } #pantalla .act p b { display: block; font-size: 52px; font-weight: 500; letter-spacing: -.02em; } #pantalla .act p span { font-size: 23px; color: #ecece8aa; }
+#pantalla .boton { left: 28px; right: 28px; top: 1192px; height: 100px; border-radius: 60px; background: #ff3b1f; color: #0a0a0b; font-size: 36px; font-weight: 500; padding: 28px 42px; } #pantalla .boton i { position: absolute; right: 14px; top: 14px; width: 72px; height: 72px; border-radius: 50%; background: #0a0a0b; } #pantalla .boton i::after { content: ""; position: absolute; left: 25px; top: 25px; width: 22px; height: 22px; border-radius: 50%; background: #ff3b1f; }
+#pantalla .noti { left: 16px; right: 16px; top: 76px; z-index: 4; display: flex; gap: 20px; align-items: center; background: #202124f7; border: 1px solid #ffffff22; border-radius: 36px; padding: 22px 24px; box-shadow: 0 20px 50px #000a; opacity: 0; }
+#pantalla .noti .ico { flex: none; width: 82px; height: 82px; border-radius: 20px; background: #0a0a0b; padding: 11px; } #pantalla .noti small { display: block; font-size: 23px; color: #ecece8aa; } #pantalla .noti p { margin: 2px 0 0; font-size: 29px; line-height: 1.24; } #pantalla .noti b { font-weight: 500; color: #ff3b1f; }
+#pantalla .vidrio { left: 0; top: 0; width: 640px; height: 1331px; z-index: 5; background: linear-gradient(112deg, rgba(214,228,255,.11), transparent 34%, transparent 72%, rgba(214,228,255,.06)); }
+#labio { position: absolute; left: 0; top: 1500px; width: 1080px; height: 200px; }
+
+#medRot { position: absolute; left: 0; width: 1080px; top: 1490px; z-index: 12; text-align: center; opacity: 0; }
+#medRot b { display: block; font-weight: 500; font-size: 78px; letter-spacing: -.025em; } #medRot span { display: block; font-size: 46px; color: #ecece8; margin-top: 10px; } #medRot em { font-style: normal; font-weight: 500; color: var(--acento); }
+#copo { position: absolute; left: -48px; top: -48px; width: 96px; height: 96px; z-index: 11; opacity: 0; filter: drop-shadow(0 0 12px rgba(255,214,150,.45)); }
+#copo canvas { display: block; width: 96px; height: 96px; }
+#copoS { position: absolute; left: -36px; top: -18px; width: 72px; height: 36px; z-index: 11; opacity: 0; background: radial-gradient(closest-side, rgba(20,10,0,.7), rgba(20,10,0,.35) 55%, transparent); }
+#gota { position: absolute; left: -21px; top: -21px; width: 42px; height: 42px; border-radius: 50%; z-index: 11; opacity: 0;
+  background: radial-gradient(circle at 34% 28%, #fff 0 9%, rgba(255,255,255,.35) 16%, rgba(255,255,255,.03) 46%, rgba(255,230,190,.45) 80%, rgba(40,22,8,.5) 100%); box-shadow: 5px 9px 10px rgba(20,10,0,.55); }
+
+#cierre { z-index: 9; opacity: 0; }
+#fecha { position: absolute; left: 0; width: 1080px; top: 290px; text-align: center; font-size: 76px; font-weight: 300; letter-spacing: .14em; color: #ecece8; opacity: 0; }
+#svgL { position: absolute; left: 0; top: 0; }
+#punta { position: absolute; left: -30px; top: -30px; width: 60px; height: 60px; border-radius: 50%; box-sizing: border-box; border: 5px solid var(--acento); box-shadow: 0 0 40px 6px rgba(255,59,31,.6); background: radial-gradient(circle, #fff 0 5px, var(--acento) 7px 13px, rgba(10,10,11,.6) 15px); }
+#logo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 1200px; opacity: 0; }
+#logo b { position: absolute; top: 1114px; width: 130px; text-align: center; font-weight: 300; font-size: 168px; line-height: 1; color: #f4f4f2; }
+.micro { text-shadow: 0 1px 10px rgba(10,10,11,.95), 0 0 24px rgba(10,10,11,.7); }
