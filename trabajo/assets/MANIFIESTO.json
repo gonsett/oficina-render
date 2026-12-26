@@ -1,0 +1,19 @@
+{
+  "imagenes": [
+    {
+      "archivo": "bici-rodillo.png",
+      "origen": "biblioteca",
+      "descripcion": "Bicicleta de ruta negra mate en rodillo de transmisión directa, con celular apagado en el manubrio (ventana, rodillo y macros)."
+    },
+    {
+      "archivo": "telefono-grafito.png",
+      "origen": "biblioteca",
+      "descripcion": "Teléfono de grafito, frontal, pantalla apagada, para el tramo de la app; reemplaza al de titanio, ya usado en el reel anterior."
+    },
+    {
+      "archivo": "medalla-paine.png",
+      "origen": "chatgpt",
+      "descripcion": "Medalla redonda de bronce oscuro envejecido con argolla arriba, con las tres torres de granito del Paine y un lago a sus pies en alto relieve; sin cinta. Vista frontal recta, disco completo y bien circular, luz cálida lateral de amanecer que marca el relieve."
+    }
+  ]
+}

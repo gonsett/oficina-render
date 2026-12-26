@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../compositions/marca.css">
+<style>
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0a0a0b; color: #f4ede3; font-family: "Titulos", sans-serif; }
+div, img { position: absolute; }
+img { left: 0; top: 0; width: 1080px; height: 1920px; }
+div.med { left: 305px; top: 800px; width: 540px; height: 798px; }
+img.med { left: 0; top: 0; width: 540px; height: auto; }
+.luz { background: linear-gradient(180deg, rgba(10,5,4,.75) 28px, rgba(10,5,4,0) 100px), linear-gradient(97deg, rgba(255,170,100,.16) 4%, rgba(255,170,100,0) 34%, rgba(14,6,4,0) 50%, rgba(14,6,4,.46) 96%); -webkit-mask: url(../compositions/img/portada-medalla.webp) 0 0 / 540px auto no-repeat; }
+.c { left: 0; width: 1080px; text-align: center; white-space: nowrap; }
+</style>
+</head>
+<body>
+<!-- La medalla colgada del manubrio de la bici del rodillo, con la ventana mojada detrás. Luz cálida desde la izquierda. Todo dentro del recorte 3:4. -->
+<img src="../compositions/img/portada-fondo.webp" alt="">
+<img src="../compositions/img/portada-bici.webp" alt="Bicicleta en el rodillo">
+<!-- Medalla: copia exacta de la biblioteca; se achica y se ilumina solo con CSS. -->
+<div class="med" style="filter:drop-shadow(2px 1px 0 #7a5128) drop-shadow(2px 1px 0 #5c3c1e) drop-shadow(2px 2px 0 #3d2713) drop-shadow(38px 30px 26px rgba(6,3,3,.78))">
+  <img class="med" src="../compositions/img/portada-medalla.webp" alt="Medalla Torres del Paine colgada del manubrio">
+</div>
+<div class="med luz"></div>
+<!-- el manubrio y el soporte del teléfono pasan por delante de la cinta -->
+<div style="left:0;top:0"><img src="../compositions/img/portada-bici.webp" alt="" style="clip-path:polygon(300px 640px,720px 640px,720px 872px,668px 874px,632px 850px,590px 841px,500px 838px,470px 858px,300px 858px)"></div>
+<div class="c" style="top:260px;font-size:184px;line-height:.98;letter-spacing:-.045em;text-shadow:0 6px 40px rgba(10,6,6,.75)"><span style="font-weight:300">Pedaleaste</span><br><span style="font-weight:500">en tu <span style="color:#ff3b1f">sala.</span></span></div>
+<div class="c" style="top:1642px;font-weight:500;font-size:34px;line-height:1;letter-spacing:.3em;text-indent:.3em">TAIVAL<span style="color:#ff3b1f">●</span></div>
+</body>
+</html>

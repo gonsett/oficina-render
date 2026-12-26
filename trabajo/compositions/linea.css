@@ -1,0 +1,35 @@
+/* Plantilla de la línea (11/12), sacada de los dos reels vara aprobados el 11/12. Las variables de marca vienen en marca.css. */
+html, body { margin: 0; background: #000; }
+#root { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; background: var(--fondo); color: var(--texto); font-family: "Titulos", sans-serif; }
+.capa { position: absolute; inset: 0; pointer-events: none; }
+
+/* Títulos en dos pesos: liviano para la frase, 500 para la palabra que pesa; el acento es un solo color. */
+#techo { z-index: 11; position: absolute; left: 0; top: 0; width: 1080px; height: 700px; background: linear-gradient(180deg, var(--fondo) 0, color-mix(in srgb, var(--fondo) 80%, transparent) 50%, transparent 100%); }
+.titular { z-index: 12; position: absolute; left: 66px; top: 246px; font-weight: var(--peso-liviano); letter-spacing: -.04em; line-height: .98; white-space: nowrap; }
+.titular span { display: block; padding: .06em .04em .2em 0; margin-bottom: -.26em; opacity: 0;
+  background: var(--relleno-titulo, linear-gradient(176deg, var(--texto) 20%, color-mix(in srgb, var(--texto) 88%, #000) 60%, color-mix(in srgb, var(--texto) 70%, #000) 100%)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.titular em { font-style: normal; font-weight: var(--peso-fuerte); -webkit-text-fill-color: var(--texto); }
+.titular em.acento { -webkit-text-fill-color: var(--acento); }
+
+/* Rótulos micro con regla fina */
+#regla { z-index: 12; position: absolute; left: 70px; right: 70px; top: 196px; height: 1px; background: linear-gradient(90deg, color-mix(in srgb, var(--texto) 53%, transparent), color-mix(in srgb, var(--texto) 13%, transparent)); transform-origin: 0 50%; }
+.micro { z-index: 12; position: absolute; top: 212px; font-family: "Micro", monospace; font-size: 23px; letter-spacing: .16em; color: color-mix(in srgb, var(--texto) 72%, transparent); white-space: nowrap; opacity: 0; }
+.izq { left: 70px; } .der { right: 70px; }
+
+/* Luz en los cortes */
+#flares { z-index: 14; }
+.flare { position: absolute; left: -200px; width: 1480px; height: 4px; margin-top: -2px; opacity: 0; mix-blend-mode: screen;
+  background: linear-gradient(90deg, transparent 0, #ffffff40 20%, #ffffff 50%, #ffffff40 80%, transparent 100%); box-shadow: 0 0 18px 4px #ffffff40, 0 0 70px 18px #ffffff20; }
+.flare.acento { background: linear-gradient(90deg, transparent 0, color-mix(in srgb, var(--acento) 25%, transparent) 20%, var(--acento-luz) 50%, color-mix(in srgb, var(--acento) 25%, transparent) 80%, transparent 100%);
+  box-shadow: 0 0 18px 4px color-mix(in srgb, var(--acento) 25%, transparent), 0 0 70px 18px color-mix(in srgb, var(--acento) 18%, transparent); }
+#fuga { z-index: 14; mix-blend-mode: screen; opacity: 0; }
+#fuga i { position: absolute; top: 300px; left: -900px; width: 900px; height: 1500px; border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255,236,200,.75), rgba(255,200,140,.25) 50%, transparent 100%); filter: blur(40px); }
+#paso { z-index: 13; opacity: 0; background: radial-gradient(circle at 50% 45%, #ffffff60 0, #ffffff30 60%, transparent 100%); }
+#chispas { z-index: 13; mix-blend-mode: screen; }
+.chispa { position: absolute; left: 0; top: 0; border-radius: 2px; background: linear-gradient(90deg, transparent, var(--acento-luz) 40%, #ffffff 60%, transparent); box-shadow: 0 0 10px 2px color-mix(in srgb, var(--acento) 33%, transparent); opacity: 0; transform-origin: 0 50%; }
+
+/* Acabado */
+#vin { z-index: 15; background: radial-gradient(120% 72% at 50% 50%, transparent 52%, #000000b0 100%); }
+#grano { z-index: 16; position: absolute; left: -300px; top: -300px; width: 1680px; height: 2520px; background: url(grano.png); opacity: .07; mix-blend-mode: overlay; pointer-events: none; }
+#negro { z-index: 17; background: #000; opacity: 0; }
