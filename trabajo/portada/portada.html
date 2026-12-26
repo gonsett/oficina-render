@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:GS;font-weight:300;src:url(../compositions/fonts/gs-300.woff2)}
+@font-face{font-family:GS;font-weight:500;src:url(../compositions/fonts/gs-500.woff2)}
+.grano{left:0;top:0;width:1080px;height:1920px;background:url(../compositions/grano.png);opacity:.06;mix-blend-mode:overlay}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0a0a0b;color:#f4f4f2;font-family:GS,sans-serif;text-align:center}
+div,h1,p,img,svg{position:absolute}
+svg{left:0;top:0}
+.piedra{left:0;top:0;width:1080px;height:1920px}
+.marca{top:266px;left:0;width:100%;font-weight:500;font-size:40px;letter-spacing:.42em;padding-left:.42em}
+.marca i{display:inline-block;width:16px;height:16px;border-radius:50%;background:#ff3b1f;margin-left:-6px}
+.sombra{border-radius:50%;background:#000}
+.medalla,.canto{top:703px;left:92px;width:896px;height:896px}
+.medalla{filter:drop-shadow(0 7px 7px rgba(0,0,0,.85)) drop-shadow(0 26px 34px rgba(0,0,0,.7))}
+.canto{-webkit-mask:url(../compositions/img/inca.webp) center/100% 100% no-repeat;mix-blend-mode:screen;background:radial-gradient(circle closest-side at 50% 57.6%,transparent 75%,#000 90%);}
+.canto i{position:absolute;inset:0;background:linear-gradient(97deg,rgba(70,135,255,.85) 7%,rgba(70,135,255,0) 36%,rgba(255,180,70,0) 62%,rgba(255,180,70,.80) 93%);mix-blend-mode:multiply}
+h1{top:372px;left:0;width:100%;font-weight:300;font-size:130px;line-height:1;letter-spacing:-.04em;white-space:nowrap;color:#f3ebdd;text-shadow:0 6px 30px rgba(0,0,0,.75)}
+h1 b{display:block;font-weight:300;height:150px}
+h1 em{display:block;font-style:normal;color:#ff3b1f;font-weight:500;font-size:172px;line-height:1.05}
+p{top:1724px;left:0;width:100%;font-weight:500;font-size:44px;color:#f3ebdd;text-shadow:0 3px 14px #000,0 0 30px #000}
+</style>
+</head>
+<body>
+<img class="piedra" src="../compositions/img/piedra-portada.jpg" alt="">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke-linecap="round">
+  <defs><filter id="b6" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1480" height="2320"><feGaussianBlur stdDeviation="6"/></filter><filter id="b24" filterUnits="userSpaceOnUse" x="-200" y="-200" width="1480" height="2320"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <g stroke="#000" stroke-width="24" opacity="0.6" transform="translate(0 9)" filter="url(#b6)"><path d="M-30 1500 C90 1482 190 1500 320 1538 C440 1574 600 1578 760 1546 C900 1518 1022 1540 996 1606 C976 1656 1004 1700 990 1760 C972 1836 912 1866 900 1950"/></g>
+  <g stroke="#ff2a0c" stroke-width="44" opacity="0.55" filter="url(#b24)"><path d="M-30 1500 C90 1482 190 1500 320 1538 C440 1574 600 1578 760 1546 C900 1518 1022 1540 996 1606 C976 1656 1004 1700 990 1760 C972 1836 912 1866 900 1950"/></g>
+  <g stroke="#ff4526" stroke-width="18" opacity="0.85" filter="url(#b6)"><path d="M-30 1500 C90 1482 190 1500 320 1538 C440 1574 600 1578 760 1546 C900 1518 1022 1540 996 1606 C976 1656 1004 1700 990 1760 C972 1836 912 1866 900 1950"/></g>
+  <g stroke="#ff3b1f" stroke-width="12" opacity="1"><path d="M-30 1500 C90 1482 190 1500 320 1538 C440 1574 600 1578 760 1546 C900 1518 1022 1540 996 1606 C976 1656 1004 1700 990 1760 C972 1836 912 1866 900 1950"/></g>
+  <g stroke="#ffc2b4" stroke-width="3.5" opacity="1"><path d="M-30 1500 C90 1482 190 1500 320 1538 C440 1574 600 1578 760 1546 C900 1518 1022 1540 996 1606 C976 1656 1004 1700 990 1760 C972 1836 912 1866 900 1950"/></g>
+</svg>
+<div class="sombra" style="left:250px;top:1525px;width:580px;height:84px;filter:blur(22px);opacity:.75"></div>
+<div class="sombra" style="left:404px;top:1550px;width:272px;height:30px;filter:blur(7px);opacity:.95"></div>
+<img class="medalla" src="../compositions/img/inca.webp" alt="">
+<div class="canto"><i></i></div>
+<div class="grano"></div>
+<div class="marca">TAIVAL<i></i></div>
+<h1><b>El día más corto.</b><em>El más largo.</em></h1>
+<p>Dos cielos, un mismo camino.</p>
+<script>
+window.portadaLista = Promise.all([document.fonts.ready, ...[...document.images].map(i=>i.decode())]);
+</script>
+</body>
+</html>

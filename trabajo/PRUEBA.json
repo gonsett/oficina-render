@@ -1,0 +1,196 @@
+{
+  "trabajo": "1ec8f152-62db-43ae-bd8d-e734a99bfea4",
+  "marca": "taival",
+  "cuando": "2026-12-25T23:01:39.847Z",
+  "ok": false,
+  "archivos": {
+    "TEXTO.md": "53821d5a010200be92cc2af463e12c96d49fd09be8983cd844f35a146b1f334f",
+    "GUION.md": "1acf9f17f671c336bb66c67cd32f1c095116c1ed510fd0bcb9d889a33e650265",
+    "sonido/voz/LOCUCION.txt": "03367e69b0dbadd94a7169a205a8d9f399fda602980334b8721bb67b92a8171c",
+    "sonido/voz/voz.wav": "a2f1f92cfb68fec6c448424a321d39f7e99c2006dd5fdd9ecceb7d2b3f872551",
+    "index.html": "6813ad6701bedd42ca7cae44f8e67fa91e3e7dd0ac2935025a8df5ec5b9fbeb6",
+    "sonido/GOLPES.json": "03d8e0bac98558205e7080c18aef793cc97e5e8769f72d4b99b5c2aee82d1a61",
+    "portada/portada.html": "e5bb79d740bfc537123c5c58f4860f665b7996bdbab08fd7d3a01899380668ff",
+    "sonido/mezcla.wav": "5558103da80047f1e0409bbd440077e750e76d663db347c86a03b75637ee3259",
+    "salida/reel.mp4": "37a188dace74726bcfa43c45f83e046cc7eea8d3ca004927771122751e661e1a",
+    "portada/portada.png": "5ec8e21839ebd7f7d232f59c8f344719b8f01fdb3cf1194a812cb0199d8ece70"
+  },
+  "cambios": [],
+  "avisos": [],
+  "controles": {
+    "plan/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "plan/1": {
+      "ok": true,
+      "motivos": []
+    },
+    "plan/2": {
+      "ok": true,
+      "motivos": []
+    },
+    "plan/3": {
+      "ok": true,
+      "motivos": []
+    },
+    "plan/4": {
+      "ok": true,
+      "motivos": []
+    },
+    "plan/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "voz/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "voz/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "escena3d/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "escena3d/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "objeto/revisar": {
+      "ok": true,
+      "motivos": []
+    },
+    "objeto/noRepiteAnterior": {
+      "ok": false,
+      "motivos": [
+        "telefono-grafito.png es la misma imagen que telefono-grafito.png del reel anterior: usá otra de la biblioteca o pedí una nueva"
+      ]
+    },
+    "objeto/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "objeto/5": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/golpesOk": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/2": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/3": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/4": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/5": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/6": {
+      "ok": true,
+      "motivos": []
+    },
+    "animatic/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/1": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/golpesOk": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/3": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/4": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/5": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/6": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/7": {
+      "ok": true,
+      "motivos": []
+    },
+    "arreglo/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "vara/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "vara/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "sonido/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "sonido/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/0": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/1": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/2": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/3": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/revisarReel": {
+      "ok": true,
+      "motivos": []
+    },
+    "render/5": {
+      "ok": true,
+      "motivos": []
+    },
+    "portada/portadaOk": {
+      "ok": true,
+      "motivos": []
+    },
+    "portada/revisarReel": {
+      "ok": true,
+      "motivos": []
+    }
+  }
+}

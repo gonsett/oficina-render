@@ -1,0 +1,102 @@
+/* Escena del reel */
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.esc { visibility: hidden; z-index: 5; }
+.titular { filter: drop-shadow(0 3px 8px rgba(0,0,0,.55)) drop-shadow(0 4px 30px rgba(0,0,0,.7)); }
+.titular.centro { left: 0; width: 1080px; text-align: center; }
+.micro { font-size: 31px; font-weight: 500; letter-spacing: .12em; color: #f4f4f2; text-shadow: 0 2px 6px #000, 0 0 16px rgba(0,0,0,.95); }
+.titular { font-weight: 500; }
+#velos { z-index: 4; }
+#velos i { position: absolute; left: 0; width: 1080px; height: 520px; }
+#velos .v1 { top: 0; background: linear-gradient(180deg, rgba(10,10,11,.66), rgba(10,10,11,.28) 60%, transparent); }
+#velos .v2 { top: 964px; height: 430px; background: radial-gradient(50% 62% at 80% 34%, rgba(52,14,10,.62), rgba(52,14,10,.3) 55%, transparent); }
+.titular.derecha { left: auto; right: 56px; text-align: right; }
+
+.hora { position: absolute; right: 56px; text-align: right; opacity: 0; text-shadow: 0 3px 22px rgba(0,0,0,.95), 0 0 6px rgba(0,0,0,.7); }
+.hora.n { top: 640px; } .hora.s { top: 1590px; }
+.hora b { display: block; font-weight: 500; font-size: 112px; letter-spacing: -.045em; line-height: 1; font-variant-numeric: tabular-nums; }
+.hora span { display: inline-block; margin-top: 8px; font-weight: 500; font-size: 32px; background: rgba(10,10,11,.66); border-radius: 30px; padding: 8px 22px 10px; }
+
+/* teléfono */
+.ambiente { position: absolute; inset: 0; background: radial-gradient(60% 34% at 12% 30%, rgba(92,130,210,.34), transparent), radial-gradient(64% 36% at 92% 76%, rgba(255,170,90,.3), transparent), radial-gradient(70% 40% at 50% 55%, rgba(255,59,31,.14), transparent); }
+.hilos { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; z-index: 2; }
+.cel { position: absolute; left: 162px; top: 280px; width: 757px; height: 1531px; transform-style: preserve-3d; }
+.cel > img { position: absolute; inset: 0; width: 100%; height: 100%; transform: translateZ(1px); }
+.lomo { position: absolute; inset: 0; transform-style: preserve-3d; }
+.lomo i { position: absolute; left: 2px; top: 2px; right: 2px; bottom: 2px; border-radius: 114px; box-sizing: border-box; border: 9px solid transparent; background: linear-gradient(105deg, #4f7fd0 0, #55524e 14%, #2a2826 40%, #8d877e 62%, #3a3733 80%, #e0a45c 100%) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.lomo i:last-child { box-shadow: 0 60px 100px rgba(0,0,0,.75); }
+.pantalla { position: absolute; left: 33px; top: 35px; width: 724px; height: 1494px; transform: translateZ(2px) scale(.974, .9785); transform-origin: 0 0; border-radius: 88px; overflow: hidden; background: #0a0a0b; color: #f4f4f2; }
+.isla { position: absolute; left: 262px; top: 20px; width: 200px; height: 56px; border-radius: 28px; background: #000; box-shadow: inset 0 0 0 1px #26272b; z-index: 3; }
+.isla::after { content: ""; position: absolute; right: 16px; top: 16px; width: 24px; height: 24px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #4a6fb0, #0a1020 70%); }
+.entrada { pointer-events: none; position: absolute; left: 0; top: 0; width: 30px; height: 1531px; overflow: visible; transform: translateZ(4px); }
+.pantalla > div { position: absolute; left: 32px; right: 32px; }
+.estado { top: 34px; z-index: 2; display: flex; justify-content: space-between; padding: 0 22px; font-size: 27px; font-weight: 500; }
+.cab { top: 112px; display: flex; justify-content: space-between; align-items: center; }
+.cab b { display: block; font-size: 52px; font-weight: 500; letter-spacing: -.025em; }
+.cab span { display: block; font-size: 32px; font-weight: 300; color: #ecece8; }
+.cab em { font-style: normal; width: 78px; height: 78px; border-radius: 50%; background: #ff3b1f; display: flex; align-items: center; justify-content: center; font-size: 44px; font-weight: 500; }
+.pantalla .km { top: 236px; display: flex; justify-content: center; align-items: baseline; gap: 12px; }
+.km b { font-weight: 500; font-size: 204px; letter-spacing: -.055em; line-height: 1; }
+.km small { font-size: 64px; font-weight: 500; color: #ff3b1f; }
+.datos { top: 456px; display: flex; border-top: 1px solid #333438; border-bottom: 1px solid #333438; padding: 14px 0; }
+.datos div { flex: 1; text-align: center; }
+.datos b { display: block; font-weight: 500; font-size: 56px; letter-spacing: -.03em; }
+.datos span { font-size: 27px; font-weight: 300; color: #ecece8; }
+.pantalla .tarjeta { left: 24px; right: 24px; top: 618px; height: 708px; border-radius: 48px; background: #17181a; border: 1px solid #35363a; }
+.t-cab { position: absolute; left: 28px; top: 24px; display: flex; gap: 24px; align-items: center; }
+.t-cab img { width: 128px; height: 128px; }
+.t-cab span { display: block; font-size: 30px; font-weight: 300; color: #ecece8; }
+.t-cab b { display: block; font-size: 62px; font-weight: 500; letter-spacing: -.025em; line-height: 1.1; }
+.mapa { position: absolute; left: 7px; top: 172px; width: 660px; height: 380px; overflow: hidden; }
+.mapa svg { display: block; width: 660px; height: 380px; }
+.total { position: absolute; left: 32px; right: 32px; top: 564px; display: flex; align-items: baseline; gap: 16px; }
+.total b { font-size: 88px; font-weight: 500; letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.total i { font-style: normal; font-size: 34px; font-weight: 300; }
+.total em { margin-left: auto; font-style: normal; font-size: 40px; font-weight: 500; color: #ff3b1f; }
+.tarjeta .barra { position: absolute; left: 32px; right: 32px; bottom: 26px; height: 16px; border-radius: 8px; background: #303135; overflow: hidden; }
+.barra i { display: block; height: 100%; width: 70%; background: #ff3b1f; }
+.pantalla .prox { top: 1350px; height: 108px; display: flex; justify-content: space-between; align-items: center; padding: 0 22px; }
+.prox span { display: block; font-size: 26px; font-weight: 300; color: #ecece8; }
+.prox b { display: block; font-size: 46px; font-weight: 500; letter-spacing: -.02em; }
+.prox em { font-style: normal; font-size: 40px; font-weight: 500; color: #ff3b1f; font-variant-numeric: tabular-nums; }
+.pantalla .reflejo { position: absolute; inset: 0; overflow: hidden; mix-blend-mode: screen; }
+.reflejo i { position: absolute; left: 0; top: -200px; width: 380px; height: 2000px; rotate: 18deg; background: linear-gradient(90deg, transparent, rgba(255,255,255,.04) 25%, rgba(255,255,255,.2) 52%, transparent); }
+.choque { position: absolute; left: 140px; top: 560px; width: 800px; height: 800px; border-radius: 50%; opacity: 0; z-index: 3; mix-blend-mode: screen; background: radial-gradient(closest-side, #fff 0, rgba(255,177,159,.85) 14%, rgba(255,59,31,.45) 40%, transparent); }
+
+/* el camino */
+#sombraI { z-index: 4; }
+#pie { z-index: 8; }
+/* medalla real de la app: sobre el fondo del cierre (z 6) y debajo de los titulares (z 12) */
+#medalla { position: absolute; inset: 0; z-index: 7; visibility: hidden; pointer-events: none; }
+#medalla img, #medalla i { position: absolute; display: block; }
+#medalla img { filter: drop-shadow(0 30px 60px rgba(0,0,0,.75)) drop-shadow(-24px 0 70px rgba(90,140,255,.35)) drop-shadow(24px 0 70px rgba(255,160,70,.4)); }
+#medalla i { background: linear-gradient(105deg, transparent 42%, rgba(255,240,208,.34) 50%, transparent 58%) no-repeat; background-size: 250% 100%; mix-blend-mode: screen; -webkit-mask: url(img/inca.webp) center / 100% 100%; mask: url(img/inca.webp) center / 100% 100%; }
+#sombraI i { position: absolute; left: 0; top: 0; width: 1080px; height: 560px; background: linear-gradient(180deg, rgba(10,10,11,.55), transparent); }
+.punto { position: absolute; left: 0; width: 1080px; top: 600px; text-align: center; opacity: 0; text-shadow: 0 3px 24px rgba(0,0,0,.95), 0 0 8px rgba(0,0,0,.7); }
+.punto b { display: block; font-weight: 500; font-size: 100px; letter-spacing: -.04em; line-height: 1.05; }
+.punto span { display: inline-block; margin-top: 10px; font-size: 38px; font-weight: 500; background: rgba(10,10,11,.7); border: 2px solid #ff3b1f; border-radius: 40px; padding: 10px 28px 13px; }
+
+.pie { position: absolute; left: 0; width: 1080px; top: 1470px; text-align: center; opacity: 0; text-shadow: 0 3px 22px rgba(0,0,0,.9); }
+.pie b { display: block; font-weight: 500; font-size: 78px; letter-spacing: -.03em; }
+.pie span { display: block; font-weight: 300; font-size: 44px; color: #ecece8; }
+
+/* cierre */
+#fin { z-index: 6; background: #0a0a0b; }
+#fin .fondo { position: absolute; inset: 0; background: radial-gradient(70% 36% at 50% 50%, rgba(255,59,31,.17), transparent), radial-gradient(50% 26% at 0% 66%, rgba(92,130,210,.22), transparent), radial-gradient(50% 26% at 100% 40%, rgba(255,170,90,.2), transparent); }
+#fin svg { position: absolute; inset: 0; width: 1080px; height: 1920px; overflow: visible; }
+.extremo { position: absolute; opacity: 0; }
+.extremo b { display: block; font-weight: 500; font-size: 62px; letter-spacing: -.02em; line-height: 1.05; }
+.extremo span { font-weight: 300; font-size: 36px; color: #ecece8; }
+.extremo.a { left: 80px; top: 1230px; }
+.extremo.b { right: 70px; top: 560px; text-align: right; }
+.arroba { position: absolute; left: 0; width: 1080px; top: 1690px; text-align: center; font-family: "Micro", monospace; font-size: 38px; letter-spacing: .1em; color: #ff3b1f; opacity: 0; }
+.titular.centro::before { content: ""; position: absolute; left: 90px; right: 90px; top: -70px; bottom: -40px; z-index: -1; background: radial-gradient(closest-side, rgba(10,10,11,.6), transparent); opacity: 0; }
+.titular.centro.con-velo::before { opacity: var(--velo, 0); }
+
+#p3 { top: 1550px; left: 66px; width: auto; text-align: left; }
+#fin { background: none; }
+#fin .arroba { z-index: 2; }
+.extremo.a { left: 80px; top: 1285px; }
+.extremo.b { right: 44px; top: 635px; }
+.titular.centro.con-velo::before { background: radial-gradient(closest-side, rgba(10,10,11,.74), rgba(10,10,11,.4) 62%, transparent); }
+/* la capa del celular hereda pointer-events:none y así la prueba de impacto (elementFromPoint) nunca daba con la pantalla; no cambia ni un píxel */
+.pantalla { pointer-events: auto; }
