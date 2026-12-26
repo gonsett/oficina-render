@@ -1,0 +1,50 @@
+/* Escena del reel «Pedaleaste en tu sala». */
+#escena { position: absolute; inset: 0; z-index: 1; overflow: hidden; background: #0a0a0b; }
+.esc { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; visibility: hidden; }
+.esc > img, .esc > canvas, .esc > svg, .esc > div { position: absolute; }
+.placa { position: absolute; left: -108px; top: -192px; width: 1296px; height: 2304px; }
+.cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.cam > img, .cam > svg { position: absolute; }
+.ruta { left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+.ruta path, .ruta-app path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.velo { left: 0; top: 0; width: 1080px; height: 1920px; }
+#fx { position: absolute; left: 0; top: 0; z-index: 5; }
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+
+/* Sala */
+#hueco { border: 20px solid #1d1a1b; box-sizing: border-box; box-shadow: 0 0 0 2400px #100d0e, inset 0 0 70px rgba(0,0,0,.55), 0 0 90px 6px rgba(255,170,130,.22); }
+#hueco b { position: absolute; background: #1d1a1b; box-shadow: 0 0 0 1px rgba(255,190,160,.18); }
+#piso { left: 0; top: 1420px; width: 1080px; height: 500px; background:
+  linear-gradient(180deg, rgba(10,10,11,0) 0, rgba(10,10,11,.5) 60%, #0a0a0b 100%),
+  repeating-conic-gradient(from 150deg at 50% -90%, #241b1a 0 2.6deg, #1a1414 2.6deg 5.2deg); border-top: 3px solid #3a2a27; }
+#derrame { left: 0; top: 1420px; width: 1080px; height: 500px; background: radial-gradient(60% 70% at 50% 0, rgba(255,165,125,.5), rgba(255,120,90,.14) 55%, transparent 80%); mix-blend-mode: screen; }
+#bici { filter: brightness(1.4); }
+#agua { left: 0; top: 0; }
+
+/* Teléfono */
+#app-fondo { left: -90px; top: -160px; width: 1260px; height: 2240px; filter: blur(14px) brightness(.8); }
+#fono { left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 990px; }
+#marco { position: absolute; left: -74px; top: 68px; width: 1229px; height: 1843px; -webkit-mask: radial-gradient(closest-side, #000 96%, transparent 100%); mask: none; mix-blend-mode: normal; }
+#marco-clip { position: absolute; left: 130px; top: 152px; width: 820px; height: 1678px; border-radius: 108px; overflow: hidden; box-shadow: 0 50px 120px rgba(0,0,0,.85), 0 0 0 2px #55524f, 0 0 60px rgba(255,150,110,.25); }
+#marco-clip img { position: absolute; left: -204px; top: -84px; width: 1229px; height: 1843px; }
+#pantalla { position: absolute; left: 144px; top: 170px; width: 660px; height: 1367px; transform: scale(1.2); transform-origin: 0 0; background: #0a0a0b; border-radius: 62px; overflow: hidden; color: #f4f4f2; font-family: "Titulos", sans-serif; font-weight: 300; }
+#pantalla div { position: absolute; white-space: nowrap; }
+#pantalla .k { font-size: 24px; color: #a9a7a4; }
+#pantalla .v { font-size: 46px; font-weight: 500; letter-spacing: -.02em; }
+#pantalla .fila { left: 36px; width: 588px; height: 84px; border-top: 1px solid #2b2c2f; }
+#pantalla .fila div:nth-child(1) { left: 0; top: 16px; font-size: 27px; font-weight: 500; }
+#pantalla .fila div:nth-child(2) { left: 0; top: 52px; font-size: 21px; color: #a9a7a4; }
+#pantalla .fila div:nth-child(3) { right: 0; top: 24px; font-size: 34px; font-weight: 500; }
+
+/* Medalla */
+#haz { left: -300px; top: -200px; width: 1680px; height: 2320px; background: conic-gradient(from 100deg at 0 25%, transparent 0 6deg, rgba(255,214,180,.2) 10deg, transparent 15deg, rgba(255,214,180,.13) 21deg, transparent 27deg, rgba(255,214,180,.17) 34deg, transparent 42deg); filter: blur(26px); }
+#halo { left: -60px; top: 210px; width: 1200px; height: 1200px; background: radial-gradient(closest-side, rgba(255,160,100,.34), rgba(255,59,31,.1) 55%, transparent 100%); }
+.medalla { left: 90px; top: 330px; width: 900px; }
+#brillo { left: 90px; top: 330px; width: 900px; height: 960px; mix-blend-mode: screen; }
+
+/* Cierre */
+#marca-final { left: 0; top: 830px; width: 1080px; height: 260px; text-align: center; font-family: "Titulos", sans-serif; font-weight: 300; font-size: 168px; letter-spacing: .14em; color: #f4f4f2; white-space: nowrap; }
+#marca-final span { position: relative; }
+#marca-final i { position: absolute; left: 50%; top: -34px; width: 30px; height: 30px; margin-left: -15px; border-radius: 50%; background: #ff3b1f; box-shadow: 0 0 0 9px #0a0a0b, 0 0 0 13px #ff3b1f, 0 0 46px 14px rgba(255,59,31,.55); }
+.sombra-texto { z-index: 11; position: absolute; left: 0; width: 1080px; height: 620px; pointer-events: none; background: radial-gradient(60% 50% at 50% 50%, rgba(10,10,11,.6), transparent 100%); opacity: 0; }
+.titular { text-shadow: none; filter: drop-shadow(0 4px 22px rgba(0,0,0,.6)); }

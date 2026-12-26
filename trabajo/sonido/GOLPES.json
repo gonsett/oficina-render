@@ -1,0 +1,43 @@
+{
+  "duracion": 35,
+  "voz": [
+    { "en": 0.3, "desde": 0.0, "dur": 5.75 },
+    { "en": 6.05, "desde": 5.78, "dur": 1.3 },
+    { "en": 7.35, "desde": 7.18, "dur": 1.7 },
+    { "en": 9.05, "desde": 8.9, "dur": 2.3 },
+    { "en": 11.45, "desde": 11.3, "dur": 4.15 },
+    { "en": 19.3, "desde": 15.55, "dur": 2.05 },
+    { "en": 23.5, "desde": 17.72, "dur": 1.45 },
+    { "en": 30.35, "desde": 19.22, "dur": 1.45 },
+    { "en": 32.5, "desde": 20.75, "dur": 1.23 }
+  ],
+  "musica": [
+    { "archivo": "musica/uplifting-dramatic_subida-lenta-emotiva_fs608811.mp3", "en": 15.45, "desde": 52.5, "dur": 17.0, "db": -10, "entra": 0.5, "sale": 3.0 }
+  ],
+  "efectos": [
+    { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 0.0, "desde": 4.0, "dur": 2.1, "db": -12 },
+    { "archivo": "sfx/amb-lluvia_real.ogg", "en": 1.6, "desde": 7.0, "dur": 0.22, "db": -3, "filtro": "highpass=f=900" },
+    { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 2.0, "desde": 6.0, "dur": 6.9, "db": -24, "filtro": "lowpass=f=500" },
+    { "archivo": "sfx/amb-lluvia_real.ogg", "en": 1.85, "desde": 3.0, "dur": 7.05, "db": -12 },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 2.05, "desde": 0.0, "dur": 1.4, "db": -16, "filtro": "lowpass=f=2500" },
+    { "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3", "en": 8.55, "desde": 0.0, "dur": 1.6, "db": -15 },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 9.0, "desde": 0.15, "dur": 0.6, "db": -17, "filtro": "lowpass=f=900" },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 9.55, "desde": 0.15, "dur": 0.6, "db": -16, "filtro": "lowpass=f=1000" },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 10.1, "desde": 0.15, "dur": 0.6, "db": -15, "filtro": "lowpass=f=1100" },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 10.65, "desde": 0.15, "dur": 0.6, "db": -14, "filtro": "lowpass=f=1200" },
+    { "archivo": "sfx/mk495-latido-medio.mp3", "en": 8.9, "desde": 2.0, "dur": 2.45, "db": -16 },
+    { "archivo": "sfx/amb-lluvia_real.ogg", "en": 8.9, "desde": 12.0, "dur": 6.6, "db": -24, "filtro": "lowpass=f=1800" },
+    { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 11.15, "desde": 0.0, "dur": 1.5, "db": -14 },
+    { "archivo": "sfx/fs-vibra.mp3", "en": 11.5, "desde": 0.0, "dur": 0.8, "db": -16 },
+    { "archivo": "sfx/mk2354.mp3", "en": 14.0, "desde": 0.0, "dur": 1.0, "db": -18 },
+    { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 15.15, "desde": 0.0, "dur": 1.5, "db": -10 },
+    { "archivo": "sfx/mk2658-viento-ambiente.mp3", "en": 15.6, "desde": 20.0, "dur": 10.0, "db": -19 },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 19.95, "desde": 0.0, "dur": 1.2, "db": -14 },
+    { "archivo": "sfx/mk2908-impacto-trailer.mp3", "en": 23.2, "desde": 0.0, "dur": 3.0, "db": -11 },
+    { "archivo": "sfx/mk1471-whoosh-viento.mp3", "en": 25.3, "desde": 0.0, "dur": 1.5, "db": -12 },
+    { "archivo": "sfx/mk1143-impacto-grave-whoosh.mp3", "en": 25.45, "desde": 0.0, "dur": 2.5, "db": -14 },
+    { "archivo": "sfx/amb-lluvia_real.ogg", "en": 29.8, "desde": 20.0, "dur": 5.2, "db": -17 },
+    { "archivo": "sfx/mk490-latido-unico.mp3", "en": 31.0, "desde": 0.0, "dur": 1.1, "db": -12 },
+    { "archivo": "sfx/mk1461-whoosh-viento-corto.mp3", "en": 33.85, "desde": 0.0, "dur": 1.1, "db": -18 }
+  ]
+}
