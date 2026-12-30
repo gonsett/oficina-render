@@ -1,0 +1,105 @@
+/* Escena del reel "La campera" */
+#lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.titular { text-shadow: none; filter: drop-shadow(0 6px 18px rgba(8,4,2,.75)); }
+.titular.gancho span { opacity: 1; }
+.micro.fijo { opacity: 1; }
+#techo { z-index: 9; opacity: .9; height: 640px; }
+
+#telclip { visibility: hidden; position: absolute; inset: 0; z-index: 5; -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 222px, #000 330px); mask-image: linear-gradient(180deg, transparent 0, transparent 222px, #000 330px); }
+#tel { position: absolute; left: 200px; top: 528px; width: 680px; height: 1390px; box-sizing: border-box; border-radius: 104px; padding: 14px;
+  background: linear-gradient(115deg, #8d7a66 0, #2b211a 9%, #0d0a08 50%, #2b211a 90%, #c8954e 100%);
+  box-shadow: 0 0 0 2px #000, inset 0 0 0 3px rgba(243,233,218,.28), 0 60px 120px 20px rgba(0,0,0,.7), 0 0 90px 4px rgba(222,90,34,.16), inset -7px 0 16px rgba(255,176,96,.55); }
+.pant { position: relative; width: 652px; height: 1362px; border-radius: 90px; overflow: hidden; background: #140c07; color: #f3e9da; font-family: "Titulos", sans-serif; }
+.pant h1 { margin: 0; font-size: 66px; font-weight: 500; letter-spacing: -.02em; line-height: 1; }
+.estado { position: absolute; left: 0; top: 0; width: 100%; height: 88px; z-index: 8; }
+.estado b { position: absolute; left: 62px; top: 32px; font-size: 29px; font-weight: 600; }
+.estado .isla { position: absolute; left: 231px; top: 22px; width: 190px; height: 54px; border-radius: 30px; background: #000; }
+.estado div { position: absolute; right: 50px; top: 36px; display: flex; gap: 8px; align-items: center; }
+.estado svg { width: 28px; height: 20px; fill: #f3e9da; }
+.estado span { display: block; width: 40px; height: 19px; border-radius: 6px; background: #f3e9da; }
+
+.vista { position: absolute; left: 0; top: 0; width: 652px; height: 1362px; }
+.lista { background: radial-gradient(90% 40% at 20% 0, #3a2110 0, #140c07 100%); }
+.lista .enc { position: absolute; left: 36px; top: 98px; }
+.lista .enc p { margin: 10px 0 0; font-size: 26px; color: #b9a58c; }
+.busca { position: absolute; left: 32px; top: 234px; width: 588px; height: 62px; box-sizing: border-box; border-radius: 20px; background: #24160d; border: 1px solid #47301d; font-size: 25px; color: #9d8a73; display: flex; align-items: center; gap: 14px; padding: 0 22px; }
+.busca svg { width: 28px; height: 28px; fill: none; stroke: #9d8a73; stroke-width: 2.2; }
+.chips { position: absolute; left: 32px; top: 320px; width: 588px; display: flex; justify-content: space-between; }
+.chips u { text-decoration: none; font-size: 25px; font-weight: 500; height: 56px; line-height: 56px; padding: 0 16px; border-radius: 30px; background: #2b1a0e; color: #d9c7ad; white-space: nowrap; }
+#c-hace { font-size: 26px; padding: 0 16px; }
+.chips u.on { background: #de5a22; color: #fff6ea; }
+.filas { position: absolute; left: 16px; top: 402px; width: 620px; height: 964px; }
+.grupo { position: absolute; left: 0; top: 0; width: 620px; }
+.fila { height: 132px; margin-bottom: 14px; box-sizing: border-box; border-radius: 30px; background: #22150c; display: flex; align-items: center; padding: 0 24px; }
+.av { flex: none; width: 82px; height: 82px; border-radius: 50%; background: linear-gradient(150deg, #e0b477, #8a5a2c); color: #1d0f05; font-style: normal; font-weight: 600; font-size: 30px; display: flex; align-items: center; justify-content: center; }
+.fila .tx { margin-left: 20px; flex: 1; display: flex; flex-direction: column; }
+.fila .tx b { font-size: 33px; font-weight: 500; }
+.fila .tx span { font-size: 24px; color: #b9a58c; margin-top: 4px; }
+.fila .dr { display: flex; flex-direction: column; align-items: flex-end; }
+.fila .dr b { font-size: 33px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.fila .dr span { font-size: 21px; color: #8f7d68; }
+#g-dejo .dr b { color: #f0884f; }
+.aro { position: absolute; left: 6px; top: 398px; width: 640px; height: 140px; overflow: visible; }
+.aro rect { fill: none; stroke: #de5a22; stroke-width: 7; filter: drop-shadow(0 0 12px rgba(222,90,34,.9)); }
+
+.velo { position: absolute; inset: 0; background: rgba(6,3,1,.68); }
+.ficha { top: 190px; height: 1172px; border-radius: 56px 56px 0 0; background: linear-gradient(180deg, #2a190d, #180e07 70%); box-shadow: 0 -20px 60px rgba(0,0,0,.55), inset 0 2px 0 rgba(243,233,218,.14); }
+.asa { position: absolute; left: 286px; top: 18px; width: 80px; height: 8px; border-radius: 4px; background: #6d5238; }
+.quien { position: absolute; left: 40px; top: 62px; display: flex; align-items: center; gap: 24px; }
+.quien .av { width: 112px; height: 112px; font-size: 40px; }
+.quien b { display: block; font-size: 46px; font-weight: 500; }
+.quien span { font-size: 25px; color: #b9a58c; }
+.ult { position: absolute; left: 32px; top: 212px; width: 588px; height: 240px; box-sizing: border-box; padding: 26px 34px; border-radius: 34px; background: #f3e9da; color: #24140a; }
+.ult span { display: block; font-size: 27px; color: #6d5640; }
+.ult b { display: block; font-size: 92px; font-weight: 500; line-height: 1.05; letter-spacing: -.03em; }
+.ult em { display: block; font-style: normal; font-size: 30px; font-weight: 600; color: #bd4510; }
+.datos { position: absolute; left: 32px; top: 472px; width: 588px; display: flex; gap: 14px; }
+.datos div { flex: 1; border-radius: 26px; background: #2f1d10; padding: 18px 22px; }
+.datos span { display: block; font-size: 22px; color: #b9a58c; }
+.datos b { display: block; font-size: 38px; font-weight: 500; white-space: nowrap; }
+.hist { position: absolute; left: 40px; top: 620px; width: 572px; }
+.hist p { margin: 0; display: flex; justify-content: space-between; font-size: 28px; padding: 22px 0; border-bottom: 1px solid #3c2816; }
+.hist p b { font-weight: 500; }
+.bot { position: absolute; left: 32px; top: 912px; width: 588px; height: 124px; border-radius: 62px; background: linear-gradient(180deg, #ef7136, #cd4a14); color: #fff6ea; font-size: 44px; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 18px; box-shadow: 0 14px 40px rgba(222,90,34,.4); }
+.bot svg { width: 50px; height: 50px; fill: none; stroke: #fff6ea; stroke-width: 1.7; }
+.bot.sec { top: 1052px; height: 88px; background: transparent; border: 2px solid #5a3d24; box-shadow: none; font-size: 30px; font-weight: 500; color: #d9c7ad; }
+
+.wa { background: #0b141a; }
+.wcab { position: absolute; left: 0; top: 0; width: 100%; height: 190px; background: #1f2c34; }
+.wcab > svg { position: absolute; left: 22px; top: 122px; width: 40px; height: 40px; fill: none; stroke: #f3e9da; stroke-width: 2.4; }
+.wcab .av { position: absolute; left: 76px; top: 101px; width: 76px; height: 76px; }
+.wcab div { position: absolute; left: 170px; top: 106px; }
+.wcab b { display: block; font-size: 33px; font-weight: 500; }
+.wcab span { font-size: 21px; color: #8fa0aa; }
+.wchat { position: absolute; left: 0; top: 190px; width: 100%; height: 552px; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 28px 24px; box-sizing: border-box; gap: 11px;
+  overflow: hidden; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' fill='none' stroke='%23f3e9da' stroke-opacity='.045' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M20 30h34v24H36l-10 9v-9h-6zM120 24a14 14 0 1 0 1 0M170 60l12 26 14-26M40 120c10-18 30-18 40 0M140 130h30v36h-30zM170 138c14 0 14 20 0 20M30 180l26 18M56 180l-26 18M100 190q14-22 28 0t28 0M95 75l8 16 18 2-13 12 4 18-17-9'/%3E%3C/svg%3E"); }
+.wchat u { align-self: center; text-decoration: none; font-size: 23px; background: #1f2c34; color: #9fb0ba; border-radius: 14px; padding: 6px 18px; }
+.wchat p { margin: 0; font-size: 31px; padding: 16px 22px; border-radius: 24px; max-width: 520px; }
+.wchat s { text-decoration: none; font-size: 19px; color: #9fb0ba; margin-left: 16px; }
+.wchat .el { align-self: flex-start; background: #1f2c34; }
+.wchat .yo { align-self: flex-end; background: #005c4b; }
+.wbarra { position: absolute; left: 0; top: 742px; width: 100%; height: 128px; background: #0b141a; display: flex; align-items: center; gap: 12px; padding: 0 16px; box-sizing: border-box; }
+.mas { flex: none; width: 44px; font-style: normal; font-size: 52px; color: #9fb0ba; text-align: center; }
+.campo { flex: 1; min-height: 108px; border-radius: 40px; background: #2a3942; padding: 12px 26px; box-sizing: border-box; font-size: 34px; line-height: 1.2; display: flex; align-items: center; }
+.campo span { white-space: pre-wrap; }
+#cursor { display: inline-block; width: 4px; height: 38px; background: #21c063; margin-left: 2px; vertical-align: middle; }
+.campo { min-height: 80px; padding: 14px 24px; font-size: 32px; }
+.campo p { margin: 0; }
+.campo span { display: inline; }
+#vacio { font-style: normal; color: #7f929c; margin-left: 6px; }
+.env { flex: none; width: 78px; height: 78px; border-radius: 50%; background: #21c063; display: flex; align-items: center; justify-content: center; }
+.env svg { width: 40px; height: 40px; fill: #06140d; }
+.teclado { position: absolute; left: 0; top: 870px; width: 100%; height: 492px; background: #2b2b2e; padding-top: 16px; box-sizing: border-box; }
+.fk { display: flex; justify-content: center; gap: 9px; margin-bottom: 18px; }
+.teclado k { display: flex; align-items: center; justify-content: center; width: 55px; height: 80px; border-radius: 11px; background: #6b6b70; box-shadow: 0 2px 0 #111; font-size: 36px; color: #fff; }
+.teclado k.esp { width: 76px; background: #48484c; font-size: 27px; }
+.f4 k.esp { width: 122px; }
+.teclado k.barra { width: 346px; font-size: 27px; }
+
+.dedo { position: absolute; left: 0; top: 0; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; border: 5px solid rgba(255,246,234,.92); background: rgba(243,233,218,.28); opacity: 0; box-shadow: 0 0 30px rgba(0,0,0,.4); z-index: 20; }
+
+#marca { position: absolute; left: 0; top: 1612px; width: 1080px; z-index: 10; text-align: center; }
+.logo { opacity: 0; font-size: 180px; font-weight: 500; line-height: 1; letter-spacing: -.035em; color: #f3e9da; filter: drop-shadow(0 10px 30px rgba(0,0,0,.8)); }
+.logo .e { position: relative; display: inline-block; }
+.logo svg { position: absolute; left: 26%; top: 4px; width: 78px; height: 47px; fill: #de5a22; }
+.arroba { opacity: 0; font-family: "Micro", monospace; font-size: 40px; letter-spacing: .12em; color: #f3e9da; margin-top: 22px; text-shadow: 0 4px 16px #000; }

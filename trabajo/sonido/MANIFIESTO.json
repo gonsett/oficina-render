@@ -1,0 +1,70 @@
+{
+  "archivos": [
+    {
+      "archivo": "sonido/mezcla.wav",
+      "tipo": "mezcla",
+      "fuente": "src/mezclar.mjs desde sonido/GOLPES.json",
+      "licencia": "la de cada componente"
+    },
+    {
+      "archivo": "sonido/voz/voz.wav",
+      "tipo": "voz",
+      "fuente": "voz de la marca (estación voz)",
+      "licencia": "propia"
+    },
+    {
+      "archivo": "sonido/musica/uplifting-dramatic_subida-lenta-emotiva_fs608811.mp3",
+      "tipo": "musica",
+      "fuente": "https://freesound.org/s/608811/",
+      "licencia": "CC0 (dominio público)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1060-tic.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1060 (recortado)",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2918.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2918",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1898.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1898",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1490.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1490",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2356.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2356",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1474.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1474",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk1492.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 1492",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    },
+    {
+      "archivo": "sonido/sfx/mk2358.mp3",
+      "tipo": "sfx",
+      "fuente": "Mixkit 2358",
+      "licencia": "Mixkit Free License (uso comercial sin atribución)"
+    }
+  ]
+}

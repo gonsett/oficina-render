@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "7c83cc68-b3b1-4aa8-8c69-b09685bb0901",
+  "marca": "tupe",
+  "fecha": "2026-12-24",
+  "concepto": {
+    "pilar": "clientes_que_vuelven",
+    "hook_archetype": "historia",
+    "formato": "historia",
+    "tema": "El cliente que dejó de venir y la campera que se olvidó",
+    "idea": "Un cliente se olvidó la campera en agosto y nunca volvió a buscarla. Pasan los meses y sigue en el perchero, juntando polvo, sin que el barbero se dé cuenta. En Tupé, Hace mucho muestra quién dejó de venir y Escribirle abre WhatsApp. La campera es la excusa para escribirle."
+  },
+  "hook": {
+    "texto": "El cliente que no volvió no te avisó",
+    "segundos": 2
+  },
+  "duracion": 40,
+  "tomas": [
+    {
+      "desde": 0,
+      "hasta": 2.6,
+      "descripcion": "Plano cerrado de una campera de abrigo colgada de un gancho de bronce. En el cuadro 0 la presilla ya está cediendo: se corta, la campera cae un palmo, queda enganchada de la capucha y larga una nube de polvo. Título completo desde el primer cuadro."
+    },
+    {
+      "desde": 2.6,
+      "hasta": 6.4,
+      "descripcion": "Corte a meses atrás, luz gris de invierno. El perchero entero de frente: cuatro ganchos, tres vacíos y la campera limpia en el tercero, todavía balanceándose como si la acabaran de colgar. La cámara retrocede despacio."
+    },
+    {
+      "desde": 6.4,
+      "hasta": 10.4,
+      "descripcion": "La cámara se acerca a la campera ya quieta. Una manga termina de caer por su peso y se frena contra la madera. La luz gris se va apagando: cierra el local. En la regla se lee Agosto."
+    },
+    {
+      "desde": 10.4,
+      "hasta": 15.2,
+      "descripcion": "Mismo encuadre, sin cortes. El sol de la ventana cruza la pared una y otra vez, cada pasada más alta y más cálida. La sombra de la campera gira con el sol y el polvo se junta en los hombros. La regla pasa de Agosto a Octubre y a Diciembre."
+    },
+    {
+      "desde": 15.2,
+      "hasta": 20,
+      "descripcion": "Diciembre, luz fuerte de verano. Plano abierto del perchero, todo quieto. La presilla cede y la campera cae un palmo: es la caída del comienzo, ahora de lejos. El polvo baja despacio por el rayo de sol."
+    },
+    {
+      "desde": 20,
+      "hasta": 24.4,
+      "descripcion": "El perchero queda atrás, en penumbra y fuera de foco. Sube el iPhone de frente, derecho y nítido, con la lista de Clientes. El filtro Hace mucho se hunde, la lista se reordena y el primero queda marcado con un aro lacre.",
+      "pantalla": "clientes-hace-mucho"
+    },
+    {
+      "desde": 24.4,
+      "hasta": 29.8,
+      "descripcion": "La ficha del cliente sube como una hoja sobre la lista oscurecida y queda quieta, con su última visita de agosto a la vista. El botón Escribirle se hunde y se abre WhatsApp con el chat de ese cliente y el campo vacío.",
+      "pantalla": "ficha-escribirle"
+    },
+    {
+      "desde": 29.8,
+      "hasta": 33,
+      "descripcion": "La cámara se acerca de frente al campo de texto. El mensaje se escribe al ritmo de la voz: Tenés la campera acá. ¿Te guardo un lugar? Queda entero y quieto al menos 0,8 s. Sin título: el texto es el mensaje.",
+      "pantalla": "whatsapp-mensaje"
+    },
+    {
+      "desde": 33,
+      "hasta": 37,
+      "descripcion": "El teléfono baja y vuelve el perchero, de frente, con sol cálido. La campera sigue en su gancho. Una gorra de verano entra de costado, emboca el gancho de al lado, gira una vez, se balancea y se queda. Hay alguien en la silla."
+    },
+    {
+      "desde": 37,
+      "hasta": 40,
+      "descripcion": "El mismo encuadre, quieto: la campera y la gorra, una al lado de la otra, con la gorra terminando de frenar. La luz baja en el fondo y entran el logo de Tupé y @tupe.app, quietos al menos 1,5 s."
+    }
+  ],
+  "voz": {
+    "texto": "El cliente que no volvió no te avisó. Se fue con el corte hecho y se olvidó la campera. Era agosto. Pensaste: cuando vuelva, se la doy. Pasó septiembre. Llegó el calor. Y la campera, ahí. Venía cada tres semanas. Y vos, con la silla llena, ni te diste cuenta. En Tupé tocás Hace mucho y ves quién dejó de venir. Entrás a su ficha, tocás Escribirle y se abre WhatsApp. El mensaje lo escribís vos. Tenés la campera acá. ¿Te guardo un lugar? Capaz viene por la campera. Y se queda a cortarse. Tupé. Escribile hoy."
+  },
+  "posteo": {
+    "texto": "Se olvidó la campera en agosto. La colgaste en el perchero y pensaste: cuando vuelva, se la doy.\n\nEstamos en diciembre y la campera sigue ahí.\n\nEl cliente que no vuelve no te avisa. No te manda un mensaje para decirte que se va. Deja de venir, y con la silla llena ni te das cuenta.\n\nEn Tupé entrás a Clientes, tocás Hace mucho y ves quién dejó de venir. Abrís su ficha, tocás Escribirle y se abre WhatsApp. El mensaje lo escribís vos, con tus palabras.\n\n¿Qué es lo más raro que se olvidó un cliente en tu barbería? Contame abajo 👇\n\nProbalo en el link de la bio @tupe.app\n\n#barberia #barberos #barberiauruguay #barbershop #clientes",
+    "hashtags": [
+      "#barberia",
+      "#barberos",
+      "#barberiauruguay",
+      "#barbershop",
+      "#clientes"
+    ]
+  },
+  "render": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 60
+  }
+}

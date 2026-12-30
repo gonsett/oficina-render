@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../compositions/marca.css">
+<link rel="stylesheet" href="../compositions/linea.css">
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b0705; }
+  #p { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  #lienzo, .capa { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  .capa { pointer-events: none; }
+  #velo { background: linear-gradient(180deg, rgba(11,7,5,.94) 0, rgba(11,7,5,.80) 33%, rgba(11,7,5,.28) 47%, rgba(11,7,5,0) 56%, rgba(11,7,5,0) 84%, rgba(11,7,5,.6) 100%); }
+  #vin2 { box-shadow: inset 0 0 220px 40px rgba(8,4,2,.75); }
+  #grano2 { background: url(../compositions/grano.png); opacity: .08; mix-blend-mode: overlay; }
+  .regla { position: absolute; left: 76px; right: 76px; top: 268px; height: 2px; background: rgba(243,233,218,.34); }
+  .kick { position: absolute; left: 76px; right: 76px; top: 292px; display: flex; justify-content: space-between; font-family: "Micro", monospace; font-size: 30px; letter-spacing: .2em; color: rgba(243,233,218,.72); }
+  h1 { position: absolute; left: 68px; top: 342px; margin: 0; font-family: "Titulos", sans-serif; color: #f3e9da; letter-spacing: -.04em; line-height: .94; filter: drop-shadow(0 8px 22px rgba(8,4,2,.85)); }
+  h1 span { display: block; white-space: nowrap; }
+  h1 .l { font-weight: 300; font-size: 158px; }
+  h1 .f { font-weight: 600; font-size: 142px; margin-top: 10px; }
+  h1 em { font-style: normal; color: #de5a22; font-size: 190px; display: block; line-height: .9; }
+</style>
+</head>
+<body>
+<div id="p">
+  <canvas id="lienzo" width="1080" height="1920"></canvas>
+  <div class="capa" id="velo"></div>
+  <div class="regla"></div>
+  <div class="kick"><span>DICIEMBRE</span><span>EL PERCHERO</span></div>
+  <h1><span class="l">No volvió</span><span class="f">ni por la<em>campera.</em></span></h1>
+  <div class="capa" id="vin2"></div>
+  <div class="capa" id="grano2"></div>
+</div>
+<script>window.LIENZO_BASE = '../compositions/img/';</script>
+<script src="../compositions/lienzo.js"></script>
+<script>
+  window.portadaLista = window.lienzoListo.then(function () { window.lienzoRender('portada'); return document.fonts.ready; });
+</script>
+</body>
+</html>

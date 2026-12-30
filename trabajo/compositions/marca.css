@@ -1,0 +1,4 @@
+/* Piel de la marca: generada por src/plantillas.mjs, no editar a mano. */
+@font-face { font-family: "Titulos"; src: url(fonts/jost.woff2) format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "Micro"; src: url(fonts/micro.woff2) format("woff2"); font-weight: 400; }
+:root { --fondo: #0b0705; --texto: #f3e9da; --acento: #de5a22; --acento-luz: #ffc49a; --peso-liviano: 300; --peso-fuerte: 500; --relleno-titulo: linear-gradient(var(--texto), var(--texto)); }
