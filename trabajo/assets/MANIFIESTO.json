@@ -1,0 +1,15 @@
+{
+  "imagenes": [
+    {
+      "archivo": "hoja.png",
+      "origen": "biblioteca",
+      "descripcion": "La planilla: hoja de papel crema lisa, de frente, sólida (opacidad total en el interior), con fondo transparente y canto apenas irregular. Recortada de biblioteca/ticket.png por dentro de los dentados. Los nombres, montos, tachones, pliegues y el avión los hace la composición sobre esta textura."
+    },
+    {
+      "archivo": "ticket.png",
+      "origen": "biblioteca",
+      "descripcion": "Original de la textura de papel (ticket térmico crema en blanco, con dentado), sin cambios, por si la composición necesita más superficie o fibra."
+    }
+  ],
+  "notas": "El guion propone estante.png como mostrador, pero ya se usa en reels vecinos y no se copió: el mostrador de madera, la luz y el fondo del local los hace el motion graphics."
+}

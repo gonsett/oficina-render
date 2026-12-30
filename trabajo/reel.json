@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "id": "78298a6c-8dbd-4cb6-9511-77d7c9619173",
+  "marca": "tupe",
+  "fecha": "2026-12-18",
+  "concepto": {
+    "pilar": "equipo_y_comisiones",
+    "hook_archetype": "pregunta",
+    "formato": "historia",
+    "tema": "Liquidación del equipo sin planilla",
+    "idea": "Sábado a la noche: el dueño suma a mano cuánto le toca a cada barbero, se equivoca y arranca de nuevo. En Tupé la cuenta está en Liquidación, por barbero, y cada uno ve la suya. La planilla tachada se pliega sola, se hace avión de papel y se va: el mostrador queda vacío."
+  },
+  "hook": {
+    "texto": "¿Cuánto le toca a cada uno?",
+    "segundos": 2,
+    "variantes": [
+      "¿Cuánto le toca a cada uno? Sin la planilla del sábado a la noche"
+    ]
+  },
+  "duracion": 34,
+  "tomas": [
+    {
+      "desde": 0,
+      "hasta": 2,
+      "descripcion": "Una planilla de papel escrita a lápiz cae de plano sobre el mostrador y rebota con peso. Tres nombres, tres montos: un tachón de grafito cruza cada monto, uno, dos, tres. Título enorme arriba: ¿Cuánto le toca a cada uno?"
+    },
+    {
+      "desde": 2,
+      "hasta": 6.4,
+      "descripcion": "La cámara baja a ras del papel: las fibras, el surco que dejó el lápiz, montos corregidos encima de otros. Una punta de la hoja, vencida, se levanta y vuelve a caer. Regla: Sábado, 22:40. Título: Falta la planilla."
+    },
+    {
+      "desde": 6.4,
+      "hasta": 11.2,
+      "descripcion": "Recorrido lateral en macro, fila por fila, con la voz: la suma de Nico se escribe y queda; la de Lucas se escribe y se tacha; en la tercera los números se amontonan contra el margen y el trazo frena. Título: ¿Y el tercero?"
+    },
+    {
+      "desde": 11.2,
+      "hasta": 12.8,
+      "descripcion": "Corte a la hoja entera de frente: un tachón largo la cruza de punta a punta y el papel se arruga apenas bajo la presión. Título: De nuevo."
+    },
+    {
+      "desde": 12.8,
+      "hasta": 15.2,
+      "descripcion": "Sin título. La hoja se pliega sola, con peso de papel: las dos puntas de arriba van al centro, se cierra por la mitad y bajan las alas. Cada doblez tapa una fila de cuentas. Queda un avión de papel apoyado en el mostrador."
+    },
+    {
+      "desde": 15.2,
+      "hasta": 20.8,
+      "descripcion": "El avión queda atrás, en penumbra y fuera de foco. Sube el iPhone de frente, derecho y nítido, con Liquidación. Un aro lacre se dibuja sobre Le toca de Nico y pasa al de Lucas y al tercero, sin tapar los montos. Título: Ya está la cuenta.",
+      "pantalla": "liquidacion"
+    },
+    {
+      "desde": 20.8,
+      "hasta": 25.8,
+      "descripcion": "En el mismo iPhone, la pantalla cambia a la Caja del barbero, con Mi liquidación. La pantalla queda quieta y el aro lacre se cierra una sola vez sobre esa tarjeta. Título: Cada uno ve la suya.",
+      "pantalla": "mi-liquidacion"
+    },
+    {
+      "desde": 25.8,
+      "hasta": 30.4,
+      "descripcion": "El iPhone baja y el foco vuelve al avión. En uno de los pliegues se lee medio tachón. La trompa se levanta, el avión despega, roza la cámara por debajo del título, gira y se pierde en el fondo oscuro del local. Título: Que vuele."
+    },
+    {
+      "desde": 30.4,
+      "hasta": 34,
+      "descripcion": "El mismo encuadre del comienzo, con el mostrador vacío y la luz cálida rasante sobre la madera. Título: El sábado a la noche es tuyo, con tuyo en lacre. Abajo, logo Tupé y @tupe.app, quietos al menos 1,5 s."
+    }
+  ],
+  "voz": {
+    "texto": "¿Cuánto le toca a cada uno? Sábado a la noche. Ya cerraste, y todavía te falta la planilla. Sumás los cortes de Nico. Los de Lucas. Al tercero ya te perdiste. Y arrancás de nuevo. En Tupé abrís Liquidación y está: cuánto le toca a cada uno, con nombre y monto. Y cada barbero mira la suya en su celular, sin tener que preguntarte. La planilla, que vuele. Tupé. El sábado a la noche es tuyo."
+  },
+  "posteo": {
+    "texto": "Sábado, diez y media de la noche. La barbería cerrada, los muchachos esperando y vos con la planilla, sumando por tercera vez.\n\nCuánto hizo Nico, cuánto hizo Lucas, cuánto le toca a cada uno. Te equivocás en una fila y arrancás de nuevo.\n\nEn Tupé entrás a Liquidación y lo ves por barbero, con el monto de cada uno. Y cada barbero puede mirar la suya desde su celular.\n\n¿Cuánto te lleva hacer las cuentas del equipo? Contame abajo 👇\n\nProbalo en el link de la bio @tupe.app\n\n#barberia #barberos #barberiauruguay #dueñodebarberia #barbershop",
+    "hashtags": [
+      "#barberia",
+      "#barberos",
+      "#barberiauruguay",
+      "#dueñodebarberia",
+      "#barbershop"
+    ]
+  },
+  "render": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 60
+  }
+}

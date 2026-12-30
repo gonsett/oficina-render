@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../compositions/marca.css">
+<link rel="stylesheet" href="../compositions/linea.css">
+<style>
+  #root { width: 1080px; height: 1920px; }
+  #lienzo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #velo { position: absolute; left: 0; top: 0; width: 1080px; height: 1000px; background: linear-gradient(180deg, #0b0705 0, #0b0705a8 45%, #0b070500 100%); }
+  h1 { position: absolute; z-index: 2; left: 62px; top: 262px; margin: 0; font-family: "Titulos"; font-weight: 300; font-size: 172px; line-height: .98; letter-spacing: -.045em; color: #f3e9da; white-space: nowrap; filter: drop-shadow(0 10px 30px #000d); }
+  h1 span { display: block; }
+  h1 em { font-style: normal; font-weight: 600; font-size: 214px; color: #de5a22; }
+  #regla { opacity: 1; top: 196px; }
+  .micro { opacity: 1; }
+  #vin { background: radial-gradient(130% 80% at 50% 50%, transparent 62%, #00000055 100%); }
+</style>
+</head>
+<body>
+<div id="root">
+  <canvas id="lienzo" width="1080" height="1920"></canvas>
+  <div id="velo"></div>
+  <div id="regla"></div>
+  <div class="micro izq">SÁBADO, 22:40</div><div class="micro der">DATOS DE MUESTRA</div>
+  <h1><span>¿Cuánto le</span><span>toca a</span><span><em>cada uno?</em></span></h1>
+  <div class="capa" id="vin"></div>
+  <div id="grano" style="background-image:url(../compositions/grano.png)"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="../compositions/img/hoja-tex.js"></script>
+<script src="../compositions/img/obj-tex.js"></script>
+<script src="../compositions/escena.js"></script>
+<script>
+  window.portadaLista = window.lienzoListo.then(function () {
+    window.lienzoEstado(3.9, { tinta: 2, dof: 0, blur: 0, dim: 1, lado: 1, ref: .7, vuelo: [-.2, .06, 0, .12, 0, 0], pliegue: { punta: .06, rizo: 1 }, cam: [0, 0, 0, 29, 52, -4, 1370], sol: [-15, 7, 3, 1.5], lapiz: [-.35, .42, -3.55, .16, .66] });
+    return document.fonts.ready;
+  });
+</script>
+</body>
+</html>
